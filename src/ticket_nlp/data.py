@@ -206,8 +206,10 @@ ones, which is what matters once this model meets a real queue.
 {variant_rows}
 
 The export mixes case, trailing spaces and "Shipping" vs "Shipping & Delivery".
-If these are left alone, the same class is split into several labels and the
-stratified split silently produces folds with missing classes in the test set.
+If these are left alone, the model learns 21 labels instead of 5, per-class
+metrics are split across spellings, and "Shipping" and "Shipping & Delivery"
+count as different answers. Canonicalising first is what makes the label set
+match the business taxonomy.
 
 ## Empty descriptions
 
