@@ -1,0 +1,10 @@
+# Direct dependencies are pinned; the rest come along with them.
+# Created with Python 3.12.16. sklearn 1.5.2 needs scipy < 1.15 for the
+# lbfgs solver to work without warnings, hence the explicit scipy pin.
+matplotlib==3.9.2
+nltk==3.9.1
+numpy==2.1.3
+pandas==2.2.3
+pytest==8.3.4
+scikit-learn==1.5.2
+scipy==1.14.1

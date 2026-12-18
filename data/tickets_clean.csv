@@ -1,0 +1,595 @@
+ticket_id,description,label,channel,created_at
+TCK-0001,I keep getting session expired every few minutes and have to log in again. I have attached a screenshot of the error. Please advise.,account_access,phone,2026-10-11
+TCK-0002,"Please remove the phone number from my 2FA, I no longer have that SIM. This started after the update on February 8. This is blocking our month-end close.",account_access,email,2026-09-12
+TCK-0003,asdfasdf,technical,web_form,2026-10-25
+TCK-0004,I updated my card last week but the renewal payment still failed. I have attached the receipt. Please advise.,billing,web_form,2026-09-15
+TCK-0005,"I would rather pause than cancel, is that possible? I do not want to be charged again. Sent from my iPhone",cancellation,email,2026-11-28
+TCK-0006,Can you explain the platform fee line on invoice INV-23947? Please advise.,billing,phone,2026-09-16
+TCK-0007,doesn't work,technical,email,2026-11-24
+TCK-0008,"Invoices are still going to my old billing email, please update it. Can you check what happened?",billing,email,2026-09-24
+TCK-0009,I am closing the company and need all subscriptions terminated. This should take effect at the end of the current period. Sent from my iPhone,cancellation,email,2026-09-26
+TCK-0010,Please close my account and delete my data. Please advise.,cancellation,email,2026-11-23
+TCK-0011,Bulk delete removed the files but the storage counter did not update. I have attached the console log.,technical,email,2026-09-10
+TCK-0012,My order 92831 was supposed to arrive on September 19 and tracking has not moved since. I have attached photos of the box. Please advise.,shipping_delivery,chat,2026-10-12
+TCK-0013,My colleague can see the project but I get an access denied error. I need access before a client call at 11am. Thanks.,account_access,phone,2026-09-11
+TCK-0014,"I need the order before August 22, is there any way to speed it up? I have attached photos of the box. Sent from my iPhone",shipping_delivery,email,2026-11-27
+TCK-0016,The courier says they attempted delivery but nobody rang the bell. Thanks.,shipping_delivery,email,2026-09-03
+TCK-0017,My account was flagged for suspicious activity and I cannot verify it. I have tried a different browser and incognito mode. Thanks.,account_access,web_form,2026-09-01
+TCK-0018,My order is 5 days late and chat support keeps closing the conversation. I need a replacement or a refund.,shipping_delivery,phone,2026-11-16
+TCK-0019,The cancellation page gives me an error when I click confirm. I already cancelled once and it did not work. Thanks.,cancellation,phone,2026-11-27
+TCK-0020,After the latest update the mobile app will not open past the splash screen. I would appreciate a quick reply.,technical,email,2026-09-06
+TCK-0021,My November subscription box never arrived.,shipping_delivery,email,2026-10-27
+TCK-0022,I would like to cancel the warranty plan I added at checkout. This should take effect at the end of the current period.,cancellation,email,2026-10-18
+TCK-0023,Tracking says delivered but nothing was left at my door. Please advise.,shipping_delivery,phone,2026-10-01
+TCK-0024,After the update the login screen is blank on my iPhone. This started after the update on September 12. I would appreciate a quick reply.,account_access,phone,2026-09-24
+TCK-0025,The dashboard takes over a minute to load and then times out. Thanks.,technical,web_form,2026-09-28
+TCK-0026,"Invoices are still going to my old billing email, please update it. Happy to send a bank statement if that helps. Thanks.",billing,email,2026-09-27
+TCK-0027,My order has shown as processing for 8 days with no update. The tracking number is 1Z657AA3380064537. This is blocking our month-end close.,shipping_delivery,email,2026-10-16
+TCK-0028,Our team uses a shared mailbox and the invite only works for one person. I already tried clearing cookies and the cache. Please advise.,account_access,email,2026-11-11
+TCK-0029,"I want to cancel my subscription, I am not using it enough to justify the price. I have been a customer for 6 years but the product no longer fits. I would appreciate a quick reply.",cancellation,email,2026-09-13
+TCK-0030,Please cancel my membership effective immediately. This is blocking our month-end close.,cancellation,email,2026-11-05
+TCK-0031,Search returns no results even for items I know exist. I would appreciate a quick reply.,technical,web_form,2026-11-16
+TCK-0032,Our nightly job fails at the authentication step with a token error. Let me know what you need from me.,technical,web_form,2026-11-01
+TCK-0033,I am locked out of the admin console after changing my password. Our whole team is affected. Thanks.,account_access,email,2026-11-16
+TCK-0035,The app crashes every time I open the reports tab. This happens for every user in our workspace. Let me know what you need from me.,technical,chat,2026-11-05
+TCK-0036,We were quoted an annual price but are being billed monthly at a higher rate. Sent from my iPhone,billing,web_form,2026-11-08
+TCK-0037,How do I cancel the trial so I am not charged next week? I do not want to be charged again.,cancellation,web_form,2026-11-22
+TCK-0038,I keep getting error ERR_UPLOAD when I export to PDF. Let me know what you need from me.,technical,email,2026-11-23
+TCK-0039,There is a charge of $79.99 on my card from you that I do not recognise. Please refund the difference. Let me know what you need from me.,billing,email,2026-10-22
+TCK-0040,"Please stop my membership, the renewal is due in two days. I already cancelled once and it did not work. Please advise.",cancellation,email,2026-09-28
+TCK-0041,I would like to cancel the warranty plan I added at checkout. Let me know if you need anything else from me. I would appreciate a quick reply.,cancellation,chat,2026-10-04
+TCK-0042,"I signed up by mistake with the wrong email, please cancel that account. I already cancelled once and it did not work. Let me know what you need from me.",cancellation,chat,2026-11-24
+TCK-0043,The desktop app shows a blank white window on launch.,technical,email,2026-10-17
+TCK-0044,I would like to cancel the warranty plan I added at checkout. Please confirm when it is done. This is blocking our month-end close.,cancellation,web_form,2026-09-25
+TCK-0045,Text in languages other than English shows as empty boxes.,technical,email,2026-11-22
+TCK-0046,The refund was issued as store credit when I asked for it to go back to my card. Happy to send a bank statement if that helps. Please advise.,cancellation,email,2026-10-21
+TCK-0047,The verification SMS arrives so late that the code has already expired. Our whole team is affected.,account_access,phone,2026-09-13
+TCK-0048,The password form rejects my new password even though it meets every rule shown.,account_access,web_form,2026-09-01
+TCK-0049,My order has shown as processing for 5 days with no update. I have attached photos of the box. Let me know what you need from me.,shipping_delivery,email,2026-11-01
+TCK-0050,The verification SMS arrives so late that the code has already expired. Thanks.,account_access,phone,2026-09-18
+TCK-0051,Can I cancel just one item from order 80345? Please confirm when it is done. This is blocking our month-end close.,cancellation,chat,2026-11-18
+TCK-0052,The tracking number does not work on the carrier site. The courier told me to contact you instead. Let me know what you need from me.,shipping_delivery,phone,2026-11-28
+TCK-0053,The order was split into two shipments and I only got tracking for one. The courier told me to contact you instead.,shipping_delivery,phone,2026-11-04
+TCK-0054,I was double charged for the same order and now the courier says it is lost.,billing,web_form,2026-11-21
+TCK-0055,I have been charged twice for the same month of the Plus Annual plan. Please refund the difference. Sent from my iPhone,billing,email,2026-10-24
+TCK-0056,The editor freezes when I paste text from Word. It worked fine last week. Let me know what you need from me.,technical,email,2026-11-28
+TCK-0057,I have decided not to renew and would like confirmation in writing. Let me know what you need from me.,cancellation,chat,2026-10-26
+TCK-0058,We were quoted an annual price but are being billed monthly at a higher rate. Thanks.,billing,email,2026-11-11
+TCK-0059,"I want to stop the monthly box, the last two were disappointing. This is blocking our month-end close.",cancellation,email,2026-10-21
+TCK-0060,After the update the login screen is blank on my iPhone. Our whole team is affected. Please advise.,account_access,phone,2026-10-10
+TCK-0061,I want to remove the extra storage plan from my account. This is blocking our month-end close.,cancellation,email,2026-09-22
+TCK-0062,"I would rather pause than cancel, is that possible? Let me know if you need anything else from me. I would appreciate a quick reply.",cancellation,chat,2026-11-25
+TCK-0063,"Charged again after cancelling, please fix this.",billing,email,2026-10-11
+TCK-0064,"I signed up by mistake with the wrong email, please cancel that account. I already cancelled once and it did not work. I would appreciate a quick reply.",cancellation,phone,2026-11-06
+TCK-0065,Please remove me from the mailing list and close the account. Please advise.,cancellation,chat,2026-10-25
+TCK-0067,I created a second account with my work email by accident and need it merged. I already tried clearing cookies and the cache. Let me know what you need from me.,account_access,web_form,2026-09-13
+TCK-0068,"I cannot switch to the new login system, it says my account already exists. This is blocking our month-end close.",account_access,web_form,2026-10-09
+TCK-0069,Can I change the delivery address before order 75038 ships? Let me know what you need from me.,shipping_delivery,chat,2026-09-25
+TCK-0070,The delivery was left in the rain and the packaging is soaked through. The courier told me to contact you instead.,shipping_delivery,email,2026-10-06
+TCK-0071,The verification SMS arrives so late that the code has already expired. I already tried clearing cookies and the cache.,account_access,phone,2026-11-14
+TCK-0072,The parcel was left on the doorstep of a building with no secure entry. Please advise.,shipping_delivery,email,2026-09-22
+TCK-0073,My colleague can see the project but I get an access denied error.,account_access,chat,2026-11-24
+TCK-0074,I was billed for a plan I downgraded from back in May. Please advise.,billing,email,2026-10-21
+TCK-0075,I am being charged for 10 seats but our team only has 6 people. Thanks.,billing,email,2026-11-13
+TCK-0076,I was charged a restocking fee that was not mentioned on the return page.,billing,email,2026-09-07
+TCK-0077,"My webhook stopped firing 14 days ago, nothing changed on our side. It worked fine last week.",technical,email,2026-10-18
+TCK-0078,The forgot password page returns a 500 error. I have tried a different browser and incognito mode. Thanks.,account_access,email,2026-10-20
+TCK-0079,I am closing the company and need all subscriptions terminated. I already cancelled once and it did not work.,cancellation,email,2026-10-20
+TCK-0080,How much notice do you need for a cancellation? Sent from my iPhone,cancellation,phone,2026-11-21
+TCK-0081,"Delivery keeps being rescheduled, this is the third date. I have attached photos of the box.",shipping_delivery,email,2026-11-02
+TCK-0082,Can't log in to pay my invoice.,account_access,email,2026-11-11
+TCK-0083,"I would rather pause than cancel, is that possible? I do not want to be charged again. I would appreciate a quick reply.",cancellation,web_form,2026-10-19
+TCK-0084,Please cancel my membership effective immediately. Sent from my iPhone,cancellation,email,2026-11-24
+TCK-0085,My subscription renewed at $79.99 instead of the $29.95 I was quoted. Let me know what you need from me.,billing,email,2026-10-09
+TCK-0086,I want to cancel the add-on but keep the main subscription. Let me know if you need anything else from me. This is blocking our month-end close.,cancellation,web_form,2026-10-28
+TCK-0087,The 2FA code from my authenticator app is always rejected. Please advise.,account_access,email,2026-10-05
+TCK-0088,"Invoices are still going to my old billing email, please update it. I would appreciate a quick reply.",billing,web_form,2026-10-12
+TCK-0089,The parcel was left on the doorstep of a building with no secure entry. I have attached photos of the box.,shipping_delivery,email,2026-10-13
+TCK-0090,The tracking number does not work on the carrier site. I need a replacement or a refund. I would appreciate a quick reply.,shipping_delivery,email,2026-10-07
+TCK-0091,"I signed up by mistake with the wrong email, please cancel that account. I have been a customer for 6 years but the product no longer fits. I would appreciate a quick reply.",cancellation,email,2026-09-25
+TCK-0092,"I need the order before October 18, is there any way to speed it up?",shipping_delivery,email,2026-10-02
+TCK-0093,"I forgot which email I signed up with, my name is Marco. This started after the update on January 9. I would appreciate a quick reply.",account_access,email,2026-09-24
+TCK-0094,"Please remove the phone number from my 2FA, I no longer have that SIM. This is blocking our month-end close.",account_access,chat,2026-11-18
+TCK-0096,Please cancel the installation appointment I booked for June 18.,cancellation,web_form,2026-09-01
+TCK-0097,I am locked out of the admin console after changing my password. Our whole team is affected. This is blocking our month-end close.,account_access,phone,2026-09-09
+TCK-0098,The admin on our account left the company and we cannot transfer ownership. Thanks.,account_access,email,2026-10-20
+TCK-0099,"Please remove the phone number from my 2FA, I no longer have that SIM. I have tried a different browser and incognito mode.",account_access,email,2026-11-20
+TCK-0100,The API returns a 500 for every request to the v2 orders endpoint. It is reproducible every time. Let me know what you need from me.,technical,email,2026-11-03
+TCK-0101,I need a VAT invoice for order 46509 for our accounting records. Can you check what happened? I would appreciate a quick reply.,billing,chat,2026-10-20
+TCK-0103,"I cannot log in, the app says my password is incorrect even after I reset it. I already tried clearing cookies and the cache.",account_access,chat,2026-09-20
+TCK-0104,I paid part of order 11267 with a gift card but the balance was charged to my card twice. Happy to send a bank statement if that helps.,billing,email,2026-10-21
+TCK-0105,I tried to cancel in settings but the button just reloads the page. Thanks.,cancellation,email,2026-10-20
+TCK-0106,"I cannot log in, the app says my password is incorrect even after I reset it. I already tried clearing cookies and the cache. I would appreciate a quick reply.",account_access,email,2026-09-19
+TCK-0107,The tracking number does not work on the carrier site. I would appreciate a quick reply.,shipping_delivery,chat,2026-11-01
+TCK-0108,How much notice do you need for a cancellation? Please confirm when it is done. Let me know what you need from me.,cancellation,email,2026-09-17
+TCK-0109,The calendar view is off by one day since the clocks changed. It worked fine last week. Sent from my iPhone,technical,phone,2026-10-25
+TCK-0111,The order was split into two shipments and I only got tracking for one.,shipping_delivery,email,2026-11-10
+TCK-0112,I paid for express shipping but the order came a week late. Let me know what you need from me.,shipping_delivery,email,2026-10-09
+TCK-0113,Our nightly job fails at the authentication step with a token error. I have attached the console log.,technical,email,2026-09-16
+TCK-0114,"I cannot switch to the new login system, it says my account already exists. Please advise.",account_access,email,2026-10-15
+TCK-0115,"Please cancel order 46877, I ordered it by mistake. I already cancelled once and it did not work. I would appreciate a quick reply.",cancellation,chat,2026-09-27
+TCK-0116,The tracking number does not work on the carrier site. Could you check with the carrier? Let me know what you need from me.,shipping_delivery,chat,2026-09-10
+TCK-0117,The refund was issued as store credit when I asked for it to go back to my card.,billing,email,2026-09-25
+TCK-0118,I keep getting session expired every few minutes and have to log in again. This started after the update on May 1. Sent from my iPhone,account_access,email,2026-11-20
+TCK-0119,Why does my bill show a late fee when the payment went out on March 15? Please advise.,billing,phone,2026-10-24
+TCK-0120,I updated my card last week but the renewal payment still failed. Please refund the difference. I would appreciate a quick reply.,billing,email,2026-11-22
+TCK-0121,The Slack integration disconnected itself and reconnecting fails. I have attached the console log. I would appreciate a quick reply.,technical,web_form,2026-09-15
+TCK-0122,Charts show no data since this morning. It is reproducible every time. This is blocking our month-end close.,technical,web_form,2026-10-27
+TCK-0123,I am being charged for 15 seats but our team only has 6 people. Happy to send a bank statement if that helps. Let me know what you need from me.,cancellation,email,2026-11-15
+TCK-0124,Cancel the renewal and refund the unused months. I do not want to be charged again. Thanks.,cancellation,email,2026-10-17
+TCK-0125,Ok,account_access,web_form,2026-10-21
+TCK-0126,My order was delivered to a neighbour and I have no idea which one. Could you check with the carrier?,shipping_delivery,email,2026-09-07
+TCK-0127,The courier says they attempted delivery but nobody rang the bell. Could you check with the carrier? I would appreciate a quick reply.,shipping_delivery,web_form,2026-10-18
+TCK-0128,The time zone setting keeps resetting to UTC after I save.,technical,web_form,2026-09-24
+TCK-0129,The page refreshes itself every few seconds while I am typing. The browser is Chrome 121 on macOS.,technical,chat,2026-09-11
+TCK-0130,The refund for my returned item has not appeared on my statement after 3 days.,billing,phone,2026-09-14
+TCK-0131,Please remove me from the mailing list and close the account.,cancellation,web_form,2026-11-24
+TCK-0132,The magic link in the email says it has already been used. Please advise.,account_access,phone,2026-09-16
+TCK-0133,"I need the order before February 26, is there any way to speed it up? Let me know what you need from me.",shipping_delivery,email,2026-09-26
+TCK-0134,Tracking says delivered but nothing was left at my door. This was a gift and the date has passed. I would appreciate a quick reply.,shipping_delivery,email,2026-09-18
+TCK-0135,Sync is stuck at uploading and never finishes. This is blocking our month-end close.,technical,email,2026-09-09
+TCK-0136,I was charged twice for order 87110 and only received one confirmation email. Thanks.,billing,email,2026-11-08
+TCK-0137,The driver delivered to the wrong building and signed for it himself. I need a replacement or a refund. Thanks.,shipping_delivery,email,2026-09-17
+TCK-0138,The package tracking link leads to a 404 page.,shipping_delivery,chat,2026-10-13
+TCK-0139,Why does my bill show a late fee when the payment went out on April 8? Please refund the difference. This is blocking our month-end close.,billing,email,2026-10-21
+TCK-0140,Our company account was charged in USD instead of EUR. Sent from my iPhone,billing,web_form,2026-10-13
+TCK-0141,The package was returned to sender but I never got a reason or a refund. Sent from my iPhone,shipping_delivery,web_form,2026-10-07
+TCK-0142,The payment page says my card is declined but my bank confirms the charge went through. Let me know what you need from me.,billing,email,2026-11-24
+TCK-0143,I paid part of order 14722 with a gift card but the balance was charged to my card twice. Sent from my iPhone,billing,phone,2026-09-22
+TCK-0144,I need to downgrade from the Plus plan to the free tier at the end of this period. This should take effect at the end of the current period. Sent from my iPhone,cancellation,email,2026-11-07
+TCK-0145,Bulk delete removed the files but the storage counter did not update. I have attached the console log. Let me know what you need from me.,technical,email,2026-11-18
+TCK-0146,"I cannot switch to the new login system, it says my account already exists. Our whole team is affected. I would appreciate a quick reply.",account_access,email,2026-11-06
+TCK-0147,The driver delivered to the wrong building and signed for it himself. Could you check with the carrier?,shipping_delivery,email,2026-10-23
+TCK-0148,The currency switched to GBP on my last invoice without any notice. Happy to send a bank statement if that helps. Thanks.,billing,email,2026-10-18
+TCK-0149,Our team uses a shared mailbox and the invite only works for one person.,account_access,chat,2026-11-06
+TCK-0150,"I cannot accept the invite, it says the invitation expired. Sent from my iPhone",account_access,email,2026-10-18
+TCK-0151,"I would rather pause than cancel, is that possible? I do not want to be charged again.",cancellation,phone,2026-09-19
+TCK-0153,"I cannot accept the invite, it says the invitation expired. This started after the update on November 5. Please advise.",account_access,web_form,2026-09-16
+TCK-0154,The page refreshes itself every few seconds while I am typing. It worked fine last week.,technical,email,2026-10-18
+TCK-0155,The bulk edit silently drops every row after the first hundred. I have attached the console log.,technical,email,2026-10-12
+TCK-0156,The parcel was left on the doorstep of a building with no secure entry. Let me know what you need from me.,shipping_delivery,web_form,2026-09-09
+TCK-0157,My order never arrived and I want to cancel it.,shipping_delivery,email,2026-11-26
+TCK-0158,"Please cancel order 85047, I ordered it by mistake.",cancellation,phone,2026-10-15
+TCK-0159,The currency switched to GBP on my last invoice without any notice. Please refund the difference. Let me know what you need from me.,billing,web_form,2026-11-09
+TCK-0160,Can I change the delivery address before order 67619 ships? This was a gift and the date has passed. Thanks.,shipping_delivery,phone,2026-09-24
+TCK-0161,Charts show no data since this morning. It worked fine last week. Let me know what you need from me.,technical,email,2026-10-21
+TCK-0162,Attachments open in a new tab as a blank page. Let me know what you need from me.,technical,chat,2026-11-14
+TCK-0163,I cancelled the add-on but I am still being billed $12.00 every month.,billing,chat,2026-11-07
+TCK-0164,Can I cancel just one item from order 25974? Sent from my iPhone,cancellation,web_form,2026-09-24
+TCK-0165,The order was split into two shipments and I only got tracking for one. I would appreciate a quick reply.,shipping_delivery,web_form,2026-10-15
+TCK-0166,I paid part of order 31643 with a gift card but the balance was charged to my card twice. Our finance close is on Friday so I need this sorted quickly. This is blocking our month-end close.,billing,email,2026-10-01
+TCK-0167,The admin on our account left the company and we cannot transfer ownership. Please advise.,account_access,email,2026-11-06
+TCK-0168,My colleague can see the project but I get an access denied error. Sent from my iPhone,account_access,email,2026-10-15
+TCK-0169,"Please remove the phone number from my 2FA, I no longer have that SIM. Our whole team is affected. Sent from my iPhone",account_access,web_form,2026-11-15
+TCK-0170,There is a charge of $24.99 on my card from you that I do not recognise. This is the second time this month. Thanks.,billing,email,2026-10-20
+TCK-0171,CSV import says 9 rows imported but the table stays empty. The browser is Chrome 123 on macOS. Sent from my iPhone,technical,web_form,2026-09-17
+TCK-0172,Please cancel my membership effective immediately. Please confirm when it is done. This is blocking our month-end close.,cancellation,email,2026-11-13
+TCK-0173,I lost my phone and now I cannot get past two-factor authentication. Our whole team is affected.,account_access,email,2026-09-16
+TCK-0174,I see two pending transactions of $29.00 each and only one should exist. Our finance close is on Friday so I need this sorted quickly. Let me know what you need from me.,billing,chat,2026-10-01
+TCK-0175,"Two items are missing from the box, the packing slip lists three. The courier told me to contact you instead.",shipping_delivery,chat,2026-09-17
+TCK-0176,The app crashes every time I open the reports tab. This happens for every user in our workspace.,technical,email,2026-09-17
+TCK-0177,After the latest update the mobile app will not open past the splash screen. Thanks.,technical,email,2026-09-16
+TCK-0178,My order is 3 days late and chat support keeps closing the conversation. Could you check with the carrier? Let me know what you need from me.,shipping_delivery,web_form,2026-11-06
+TCK-0180,"I forgot which email I signed up with, my name is Maya. I need access before a client call at 2pm.",account_access,email,2026-11-20
+TCK-0181,Can I change the delivery address before order 68341 ships? Let me know what you need from me.,shipping_delivery,phone,2026-11-08
+TCK-0182,My order has shown as processing for 7 days with no update. Please advise.,shipping_delivery,email,2026-11-08
+TCK-0183,The shipping address on the confirmation is my old apartment. The tracking number is 1Z446AA8281641403.,shipping_delivery,phone,2026-11-18
+TCK-0184,My package arrived with the box crushed and the item inside is broken. This was a gift and the date has passed. Sent from my iPhone,shipping_delivery,email,2026-11-17
+TCK-0185,I cancelled the add-on but I am still being billed $9.99 every month.,billing,email,2026-09-07
+TCK-0186,My account is locked after 9 failed login attempts and I cannot unlock it. I have attached a screenshot of the error. Let me know what you need from me.,account_access,phone,2026-11-05
+TCK-0187,The editor freezes when I paste text from Word.,technical,email,2026-11-18
+TCK-0188,The Slack integration disconnected itself and reconnecting fails. This happens for every user in our workspace. Thanks.,technical,email,2026-09-16
+TCK-0189,The app crashed while I was cancelling my subscription.,technical,email,2026-10-05
+TCK-0190,I want to cancel the add-on but keep the main subscription.,cancellation,web_form,2026-11-03
+TCK-0192,The courier marked my order as refused but I never spoke to anyone.,cancellation,phone,2026-10-05
+TCK-0193,I received a delivery notification for an order I never placed. Could you check with the carrier? This is blocking our month-end close.,shipping_delivery,email,2026-10-15
+TCK-0194,I have decided not to renew and would like confirmation in writing. This is blocking our month-end close.,cancellation,phone,2026-10-28
+TCK-0195,The app crashes every time I open the reports tab. It worked fine last week.,technical,email,2026-11-21
+TCK-0196,I need to downgrade from the Starter plan to the free tier at the end of this period. I would appreciate a quick reply.,cancellation,email,2026-10-03
+TCK-0197,Cancel the renewal and refund the unused months.,cancellation,phone,2026-10-20
+TCK-0198,"I forgot which email I signed up with, my name is Leah. Sent from my iPhone",account_access,email,2026-09-17
+TCK-0199,Attachments open in a new tab as a blank page. It worked fine last week. I would appreciate a quick reply.,technical,email,2026-11-19
+TCK-0200,"I forgot which email I signed up with, my name is Jonas. I have attached a screenshot of the error. Let me know what you need from me.",account_access,phone,2026-09-04
+TCK-0201,Why does my bill show a late fee when the payment went out on April 14? Let me know what you need from me.,billing,web_form,2026-11-16
+TCK-0202,I get a CORS error when calling the API from our frontend. I already reinstalled the app. This is blocking our month-end close.,technical,email,2026-10-08
+TCK-0203,My receipt for April is missing the tax breakdown.,billing,phone,2026-10-20
+TCK-0204,Our team uses a shared mailbox and the invite only works for one person. I have attached a screenshot of the error. Thanks.,account_access,phone,2026-10-25
+TCK-0205,My order has shown as processing for 8 days with no update. I need a replacement or a refund.,shipping_delivery,email,2026-11-22
+TCK-0206,"I signed up by mistake with the wrong email, please cancel that account. I do not want to be charged again. Sent from my iPhone",cancellation,chat,2026-10-13
+TCK-0207,I have decided not to renew and would like confirmation in writing. I already cancelled once and it did not work. Thanks.,cancellation,web_form,2026-10-12
+TCK-0209,The price on my renewal quote does not match what was taken from my account this morning. Sent from my iPhone,billing,email,2026-09-15
+TCK-0210,The delivery estimate changed three times after I paid for next-day. I would appreciate a quick reply.,shipping_delivery,chat,2026-10-28
+TCK-0211,I am closing the company and need all subscriptions terminated. I have been a customer for 4 years but the product no longer fits.,cancellation,email,2026-10-16
+TCK-0212,I was charged twice for order 19305 and only received one confirmation email.,billing,email,2026-11-01
+TCK-0213,I keep getting session expired every few minutes and have to log in again. I have tried a different browser and incognito mode. Thanks.,account_access,phone,2026-09-25
+TCK-0214,I have decided not to renew and would like confirmation in writing. I have been a customer for 6 years but the product no longer fits.,billing,chat,2026-09-28
+TCK-0215,My order 28714 was supposed to arrive on October 22 and tracking has not moved since.,shipping_delivery,email,2026-11-12
+TCK-0216,Our team uses a shared mailbox and the invite only works for one person. I need access before a client call at 2pm. I would appreciate a quick reply.,account_access,email,2026-11-26
+TCK-0217,I keep getting error E-1042 when I export to PDF. The browser is Chrome 122 on macOS. Sent from my iPhone,technical,web_form,2026-11-19
+TCK-0218,How much notice do you need for a cancellation? Let me know if you need anything else from me. Thanks.,cancellation,chat,2026-10-08
+TCK-0219,The discount code was accepted at checkout but I was charged the full price anyway. This is blocking our month-end close.,billing,phone,2026-11-13
+TCK-0220,Our company account was charged in USD instead of EUR. Our finance close is on Friday so I need this sorted quickly. Please advise.,billing,chat,2026-10-17
+TCK-0221,I am being charged for 5 seats but our team only has 6 people. This is blocking our month-end close.,billing,phone,2026-11-17
+TCK-0222,The delivery was late so I want a refund on the shipping fee.,cancellation,email,2026-10-24
+TCK-0223,I need to take over an account registered under a colleague who has left. I have attached a screenshot of the error. Please advise.,account_access,chat,2026-09-17
+TCK-0224,The QR code for setting up 2FA will not scan.,account_access,web_form,2026-09-22
+TCK-0225,The payment page says my card is declined but my bank confirms the charge went through. This is blocking our month-end close.,billing,web_form,2026-09-01
+TCK-0226,"Two items are missing from the box, the packing slip lists three. The tracking number is 1Z232AA1370292681. Please advise.",shipping_delivery,web_form,2026-11-01
+TCK-0227,My parcel is stuck in customs and I have had no update for 16 days. I need a replacement or a refund.,shipping_delivery,chat,2026-10-22
+TCK-0228,The tracking number does not work on the carrier site. The tracking number is 1Z133AA3598862507. I would appreciate a quick reply.,shipping_delivery,chat,2026-11-19
+TCK-0229,I received a delivery notification for an order I never placed. Please advise.,shipping_delivery,chat,2026-09-03
+TCK-0230,The payment page says my card is declined but my bank confirms the charge went through.,billing,email,2026-11-22
+TCK-0231,The courier says they attempted delivery but nobody rang the bell. I have attached photos of the box.,shipping_delivery,phone,2026-11-21
+TCK-0232,Our nightly job fails at the authentication step with a token error.,technical,web_form,2026-11-12
+TCK-0233,"Please stop my membership, the renewal is due in two days. I already cancelled once and it did not work. Thanks.",cancellation,email,2026-11-22
+TCK-0234,My receipt for May is missing the tax breakdown. Our finance close is on Friday so I need this sorted quickly. This is blocking our month-end close.,billing,web_form,2026-10-24
+TCK-0235,I am being charged for 20 seats but our team only has 4 people. Please refund the difference.,billing,email,2026-10-26
+TCK-0236,The tracking number does not work on the carrier site. The courier told me to contact you instead.,shipping_delivery,phone,2026-09-20
+TCK-0237,"I cannot switch to the new login system, it says my account already exists. Our whole team is affected. Sent from my iPhone",technical,web_form,2026-11-21
+TCK-0238,The calendar view is off by one day since the clocks changed. The browser is Chrome 122 on macOS.,technical,email,2026-10-22
+TCK-0239,I am being charged for 5 seats but our team only has 3 people. I have attached the receipt.,billing,email,2026-10-25
+TCK-0240,I am being charged for 15 seats but our team only has 3 people. Can you check what happened? Let me know what you need from me.,billing,email,2026-10-08
+TCK-0241,Uploads over 50 MB fail with a network error. Let me know what you need from me.,technical,email,2026-11-11
+TCK-0242,The package was returned to sender but I never got a reason or a refund. Could you check with the carrier?,shipping_delivery,phone,2026-10-13
+TCK-0243,My account is locked after 9 failed login attempts and I cannot unlock it. Please advise.,account_access,email,2026-11-28
+TCK-0244,I can log in on the website but not in the desktop app. This is blocking our month-end close.,account_access,web_form,2026-11-03
+TCK-0246,The parcel was left on the doorstep of a building with no secure entry. I need a replacement or a refund. Sent from my iPhone,shipping_delivery,web_form,2026-11-24
+TCK-0247,Can you explain the platform fee line on invoice INV-50538? Let me know what you need from me.,billing,phone,2026-11-02
+TCK-0248,My order was delivered to a neighbour and I have no idea which one. Please advise.,shipping_delivery,email,2026-09-16
+TCK-0249,The payment page says my card is declined but my bank confirms the charge went through. Happy to send a bank statement if that helps. Let me know what you need from me.,billing,chat,2026-11-22
+TCK-0251,"I cannot log in, the app says my password is incorrect even after I reset it.",account_access,phone,2026-10-01
+TCK-0252,The price on my renewal quote does not match what was taken from my account this morning.,billing,email,2026-09-25
+TCK-0253,I am locked out of the admin console after changing my password.,account_access,phone,2026-09-25
+TCK-0254,I cancelled the add-on but I am still being billed $24.99 every month. Sent from my iPhone,billing,chat,2026-11-15
+TCK-0255,I updated my card last week but the renewal payment still failed. Sent from my iPhone,billing,email,2026-09-09
+TCK-0256,Text in languages other than English shows as empty boxes. It is reproducible every time. Sent from my iPhone,technical,email,2026-11-17
+TCK-0257,"I would rather pause than cancel, is that possible? I already cancelled once and it did not work. Let me know what you need from me.",cancellation,email,2026-09-17
+TCK-0258,The parcel was left on the doorstep of a building with no secure entry. The courier told me to contact you instead. I would appreciate a quick reply.,shipping_delivery,chat,2026-10-20
+TCK-0259,After the update the login screen is blank on my iPhone. This started after the update on February 15.,account_access,email,2026-09-01
+TCK-0260,The shipping address on the confirmation is my old apartment. This was a gift and the date has passed. I would appreciate a quick reply.,shipping_delivery,email,2026-11-02
+TCK-0261,"I want to stop the monthly box, the last two were disappointing. This should take effect at the end of the current period. Please advise.",cancellation,email,2026-10-07
+TCK-0262,How do I cancel the trial so I am not charged next week? This should take effect at the end of the current period. This is blocking our month-end close.,cancellation,chat,2026-09-28
+TCK-0263,"I cannot switch to the new login system, it says my account already exists. This started after the update on May 22.",account_access,phone,2026-09-08
+TCK-0265,Only one of the two boxes in my order arrived. I have attached photos of the box. Sent from my iPhone,shipping_delivery,phone,2026-10-22
+TCK-0266,"I cannot accept the invite, it says the invitation expired. I have tried a different browser and incognito mode. I would appreciate a quick reply.",account_access,phone,2026-10-10
+TCK-0267,I am being charged for 5 seats but our team only has 6 people. Let me know what you need from me.,billing,email,2026-11-14
+TCK-0268,I am being charged for 5 seats but our team only has 6 people. Happy to send a bank statement if that helps. Let me know what you need from me.,billing,email,2026-09-08
+TCK-0269,"Please cancel the duplicate order, I only meant to buy one. Please advise.",cancellation,phone,2026-09-28
+TCK-0270,The courier says they attempted delivery but nobody rang the bell. Please advise.,shipping_delivery,web_form,2026-09-02
+TCK-0271,I was charged a restocking fee that was not mentioned on the return page. Happy to send a bank statement if that helps. I would appreciate a quick reply.,billing,email,2026-11-24
+TCK-0272,"I need to end the contract early, what are the fees?",cancellation,email,2026-10-09
+TCK-0273,"I forgot which email I signed up with, my name is Grace. I would appreciate a quick reply.",account_access,phone,2026-11-20
+TCK-0274,Search returns no results even for items I know exist. It is reproducible every time.,technical,email,2026-09-04
+TCK-0275,I want to cancel the add-on but keep the main subscription. I would appreciate a quick reply.,cancellation,email,2026-10-13
+TCK-0276,The magic link in the email says it has already been used. I already tried clearing cookies and the cache. This is blocking our month-end close.,account_access,chat,2026-11-08
+TCK-0277,There is a charge of $79.50 on my card from you that I do not recognise. Let me know what you need from me.,billing,web_form,2026-09-05
+TCK-0278,My account was flagged for suspicious activity and I cannot verify it. This started after the update on August 22.,account_access,email,2026-11-04
+TCK-0279,Bulk delete removed the files but the storage counter did not update. Sent from my iPhone,technical,phone,2026-11-04
+TCK-0280,My package arrived with the box crushed and the item inside is broken. I have attached photos of the box.,shipping_delivery,email,2026-10-02
+TCK-0281,I need to add a second admin but the invite button is greyed out. I have attached a screenshot of the error. Thanks.,account_access,email,2026-10-27
+TCK-0283,I cancelled last month but the subscription is still active. I would appreciate a quick reply.,cancellation,email,2026-09-05
+TCK-0284,"I want to stop the monthly box, the last two were disappointing. I would appreciate a quick reply.",cancellation,email,2026-09-19
+TCK-0285,The cancellation page gives me an error when I click confirm. I do not want to be charged again. Please advise.,cancellation,web_form,2026-09-18
+TCK-0286,The tracking number does not work on the carrier site. Could you check with the carrier?,shipping_delivery,email,2026-11-26
+TCK-0287,The admin on our account left the company and we cannot transfer ownership. I would appreciate a quick reply.,account_access,chat,2026-11-07
+TCK-0288,The app logs me out whenever I open a second tab. The browser is Chrome 122 on macOS. Please advise.,technical,phone,2026-11-24
+TCK-0289,I updated my card last week but the renewal payment still failed. Our finance close is on Friday so I need this sorted quickly.,billing,email,2026-11-27
+TCK-0290,I received a delivery notification for an order I never placed.,shipping_delivery,email,2026-09-13
+TCK-0291,I would like to cancel the warranty plan I added at checkout. I already cancelled once and it did not work. Thanks.,cancellation,phone,2026-10-04
+TCK-0292,My account is locked after 8 failed login attempts and I cannot unlock it. Our whole team is affected.,account_access,email,2026-09-24
+TCK-0293,I paid for express shipping but the order came a week late. Please advise.,shipping_delivery,email,2026-09-22
+TCK-0294,The payment page says my card is declined but my bank confirms the charge went through. Happy to send a bank statement if that helps. Please advise.,billing,chat,2026-10-12
+TCK-0295,"I need to end the contract early, what are the fees? This is blocking our month-end close.",cancellation,email,2026-11-08
+TCK-0296,After the update the login screen is blank on my iPhone. I already tried clearing cookies and the cache. Please advise.,account_access,phone,2026-09-25
+TCK-0297,Uploads over 20 MB fail with a network error. I already reinstalled the app. Thanks.,technical,phone,2026-09-10
+TCK-0298,I keep getting error ERR_UPLOAD when I export to PDF. Thanks.,technical,phone,2026-09-22
+TCK-0299,The editor freezes when I paste text from Word. I have attached the console log. Let me know what you need from me.,technical,email,2026-10-20
+TCK-0300,Only one of the two boxes in my order arrived. I need a replacement or a refund. Sent from my iPhone,shipping_delivery,email,2026-11-02
+TCK-0301,I lost my phone and now I cannot get past two-factor authentication. I have tried a different browser and incognito mode. Sent from my iPhone,account_access,email,2026-09-18
+TCK-0302,The Slack integration disconnected itself and reconnecting fails. This is blocking our month-end close.,technical,email,2026-11-08
+TCK-0303,I updated my card last week but the renewal payment still failed. Can you check what happened? Let me know what you need from me.,billing,phone,2026-11-27
+TCK-0304,"Please cancel order 97528, I ordered it by mistake. Let me know if you need anything else from me.",cancellation,chat,2026-09-14
+TCK-0305,After the latest update the mobile app will not open past the splash screen. The browser is Chrome 119 on macOS. Sent from my iPhone,technical,email,2026-10-22
+TCK-0306,My account is locked after 5 failed login attempts and I cannot unlock it. I have attached a screenshot of the error.,account_access,web_form,2026-09-20
+TCK-0307,There is a charge of $99.95 on my card from you that I do not recognise. Can you check what happened? Thanks.,billing,web_form,2026-11-16
+TCK-0308,"Delivery keeps being rescheduled, this is the third date. This is blocking our month-end close.",shipping_delivery,web_form,2026-11-07
+TCK-0309,The 2FA code from my authenticator app is always rejected. I have attached a screenshot of the error. I would appreciate a quick reply.,account_access,chat,2026-11-13
+TCK-0310,The magic link in the email says it has already been used. Thanks.,account_access,email,2026-11-19
+TCK-0311,PDF export cuts off the last column of every table. It is reproducible every time. Sent from my iPhone,account_access,email,2026-09-27
+TCK-0312,The 2FA code from my authenticator app is always rejected. This is blocking our month-end close.,account_access,phone,2026-10-27
+TCK-0313,Our nightly job fails at the authentication step with a token error. This is blocking our month-end close.,technical,phone,2026-09-07
+TCK-0314,"Invoices are still going to my old billing email, please update it.",billing,email,2026-11-02
+TCK-0315,My order has shown as processing for 11 days with no update. Let me know what you need from me.,shipping_delivery,email,2026-11-09
+TCK-0316,The refund was issued as store credit when I asked for it to go back to my card. I have attached the receipt.,billing,chat,2026-09-17
+TCK-0317,I keep getting error 500 when I export to PDF. This happens for every user in our workspace. Thanks.,technical,email,2026-10-12
+TCK-0318,I get a CORS error when calling the API from our frontend. It is reproducible every time. Thanks.,technical,email,2026-10-27
+TCK-0319,The fragile sticker was ignored and the glass arrived shattered. The tracking number is 1Z526AA5425044246. Sent from my iPhone,cancellation,email,2026-09-18
+TCK-0320,The time zone setting keeps resetting to UTC after I save. Thanks.,technical,web_form,2026-11-05
+TCK-0321,"I cannot switch to the new login system, it says my account already exists. This started after the update on April 27.",account_access,email,2026-10-24
+TCK-0322,After the update the login screen is blank on my iPhone. I would appreciate a quick reply.,account_access,phone,2026-09-10
+TCK-0323,The invoice address is wrong and our finance team has rejected it. This is blocking our month-end close.,billing,email,2026-10-23
+TCK-0324,The invoice address is wrong and our finance team has rejected it. Please advise.,billing,email,2026-09-14
+TCK-0325,There is a charge of $59.00 on my card from you that I do not recognise. Sent from my iPhone,billing,chat,2026-10-28
+TCK-0326,I am locked out of the admin console after changing my password. I have attached a screenshot of the error. Let me know what you need from me.,account_access,email,2026-11-20
+TCK-0327,The delivery estimate changed three times after I paid for next-day. Let me know what you need from me.,shipping_delivery,email,2026-11-21
+TCK-0328,I was charged a restocking fee that was not mentioned on the return page. Please refund the difference. Sent from my iPhone,billing,phone,2026-11-19
+TCK-0329,The verification SMS arrives so late that the code has already expired. I need access before a client call at 4pm.,account_access,chat,2026-11-09
+TCK-0330,The dashboard takes over a minute to load and then times out.,technical,web_form,2026-11-10
+TCK-0331,help,technical,phone,2026-09-23
+TCK-0332,I received a delivery notification for an order I never placed. This was a gift and the date has passed. Let me know what you need from me.,shipping_delivery,chat,2026-09-10
+TCK-0333,Sync is stuck at uploading and never finishes. It worked fine last week. Please advise.,technical,email,2026-10-06
+TCK-0334,The referral credit I was promised in November never appeared on my account. Please refund the difference. Please advise.,billing,phone,2026-09-02
+TCK-0335,Tracking says delivered but nothing was left at my door. Could you check with the carrier? Thanks.,shipping_delivery,email,2026-10-18
+TCK-0336,I can log in on the website but not in the desktop app. I would appreciate a quick reply.,technical,web_form,2026-09-16
+TCK-0337,"I need to end the contract early, what are the fees? Let me know if you need anything else from me. Sent from my iPhone",cancellation,email,2026-10-08
+TCK-0338,Cancel the renewal and refund the unused months. Let me know if you need anything else from me.,cancellation,web_form,2026-11-06
+TCK-0339,I have decided not to renew and would like confirmation in writing. Thanks.,cancellation,email,2026-11-27
+TCK-0340,Can you explain the platform fee line on invoice INV-41195? This is the second time this month. Thanks.,billing,phone,2026-09-20
+TCK-0341,The time zone setting keeps resetting to UTC after I save. Sent from my iPhone,technical,email,2026-09-06
+TCK-0342,My account was flagged for suspicious activity and I cannot verify it. Sent from my iPhone,account_access,email,2026-10-20
+TCK-0344,Search returns no results even for items I know exist.,technical,phone,2026-10-17
+TCK-0345,My order is 4 days late and chat support keeps closing the conversation. I have attached photos of the box. I would appreciate a quick reply.,shipping_delivery,email,2026-09-01
+TCK-0346,Only one of the two boxes in my order arrived. I would appreciate a quick reply.,shipping_delivery,email,2026-09-07
+TCK-0347,Sync is stuck at uploading and never finishes. This happens for every user in our workspace.,account_access,phone,2026-10-17
+TCK-0348,The app crashes every time I open the reports tab. Please advise.,technical,email,2026-11-24
+TCK-0349,The delivery estimate changed three times after I paid for next-day. Please advise.,shipping_delivery,phone,2026-11-27
+TCK-0350,I was charged twice for order 44522 and only received one confirmation email.,billing,email,2026-10-18
+TCK-0351,Please stop the recurring payment on the card ending 2169.,billing,web_form,2026-10-07
+TCK-0352,My order has shown as processing for 15 days with no update. The courier told me to contact you instead. Sent from my iPhone,shipping_delivery,email,2026-09-10
+TCK-0353,Can I cancel before the trial ends and avoid the annual charge? I have been a customer for 3 years but the product no longer fits. Sent from my iPhone,cancellation,email,2026-11-13
+TCK-0354,The tracking says it left the depot four days ago and then nothing. I need a replacement or a refund. Sent from my iPhone,shipping_delivery,email,2026-09-09
+TCK-0355,I want to cancel the add-on but keep the main subscription. This is blocking our month-end close.,cancellation,phone,2026-09-04
+TCK-0356,"Please cancel order 47700, I ordered it by mistake.",cancellation,email,2026-10-01
+TCK-0357,The magic link in the email says it has already been used.,account_access,email,2026-09-19
+TCK-0358,My receipt for October is missing the tax breakdown. Can you check what happened? This is blocking our month-end close.,billing,web_form,2026-09-26
+TCK-0359,"I forgot which email I signed up with, my name is Nina. Our whole team is affected.",account_access,web_form,2026-09-17
+TCK-0360,I keep getting session expired every few minutes and have to log in again. This is blocking our month-end close.,account_access,email,2026-11-20
+TCK-0361,My order is 7 days late and chat support keeps closing the conversation. I have attached photos of the box. This is blocking our month-end close.,shipping_delivery,email,2026-09-21
+TCK-0362,"I would rather pause than cancel, is that possible? Please confirm when it is done.",cancellation,chat,2026-09-14
+TCK-0364,I want to add a note for the courier to leave the parcel with the concierge. Could you check with the carrier? Sent from my iPhone,shipping_delivery,web_form,2026-10-05
+TCK-0365,Our purchase order number is missing from the invoice so procurement will not pay it. Please refund the difference. This is blocking our month-end close.,billing,web_form,2026-09-13
+TCK-0366,Uploads work on wifi but fail on mobile data. I have attached the console log. Sent from my iPhone,technical,email,2026-10-17
+TCK-0367,The package was returned to sender but I never got a reason or a refund. I need a replacement or a refund.,shipping_delivery,email,2026-11-21
+TCK-0368,I was charged twice for order 33509 and only received one confirmation email. Let me know what you need from me.,billing,web_form,2026-10-21
+TCK-0369,The desktop app shows a blank white window on launch. This is blocking our month-end close.,technical,phone,2026-11-09
+TCK-0370,The mobile app drains the battery even when it is closed. The browser is Chrome 121 on macOS.,technical,phone,2026-10-13
+TCK-0371,The app logs me out whenever I open a second tab. I have attached the console log.,technical,phone,2026-11-18
+TCK-0372,The fragile sticker was ignored and the glass arrived shattered. I need a replacement or a refund.,shipping_delivery,email,2026-11-17
+TCK-0373,Please close my account and delete my data. This should take effect at the end of the current period. I would appreciate a quick reply.,cancellation,email,2026-10-15
+TCK-0374,My account was flagged for suspicious activity and I cannot verify it.,account_access,chat,2026-09-03
+TCK-0375,I am being charged for 15 seats but our team only has 3 people. I have attached the receipt.,billing,phone,2026-11-20
+TCK-0376,I get a CORS error when calling the API from our frontend. The browser is Chrome 120 on macOS.,technical,email,2026-10-20
+TCK-0377,I tried to cancel in settings but the button just reloads the page. I have been a customer for 4 years but the product no longer fits. Let me know what you need from me.,cancellation,email,2026-11-23
+TCK-0378,Sync is stuck at uploading and never finishes. I already reinstalled the app.,technical,phone,2026-10-15
+TCK-0379,I am locked out of the admin console after changing my password. Our whole team is affected. I would appreciate a quick reply.,account_access,email,2026-11-02
+TCK-0380,Our purchase order number is missing from the invoice so procurement will not pay it. Can you check what happened?,billing,email,2026-09-12
+TCK-0381,I want to remove the extra storage plan from my account. Please advise.,cancellation,phone,2026-09-01
+TCK-0382,My order has shown as processing for 8 days with no update. The courier told me to contact you instead. Please advise.,shipping_delivery,chat,2026-09-19
+TCK-0383,Notifications arrive hours late or not at all. This is blocking our month-end close.,technical,email,2026-10-05
+TCK-0384,"Please cancel and refund order 88213, the item arrived damaged.",cancellation,email,2026-10-23
+TCK-0385,Our purchase order number is missing from the invoice so procurement will not pay it. I have attached the receipt. I would appreciate a quick reply.,billing,email,2026-09-07
+TCK-0386,Please cancel the installation appointment I booked for July 15. This is blocking our month-end close.,cancellation,email,2026-11-16
+TCK-0387,Notifications arrive hours late or not at all. Thanks.,technical,chat,2026-09-02
+TCK-0388,Can you explain the platform fee line on invoice INV-42953?,billing,email,2026-11-18
+TCK-0389,PDF export cuts off the last column of every table. Let me know what you need from me.,technical,email,2026-09-06
+TCK-0390,We were quoted an annual price but are being billed monthly at a higher rate. This is the second time this month. I would appreciate a quick reply.,billing,email,2026-09-19
+TCK-0391,Please remove me from the mailing list and close the account. This is blocking our month-end close.,cancellation,email,2026-11-16
+TCK-0392,"I need to end the contract early, what are the fees? Please confirm when it is done. Thanks.",cancellation,web_form,2026-11-17
+TCK-0393,I need to add a second admin but the invite button is greyed out. I would appreciate a quick reply.,account_access,email,2026-09-04
+TCK-0394,The forgot password page returns a 500 error. I would appreciate a quick reply.,account_access,email,2026-09-22
+TCK-0395,The tracking number does not work on the carrier site. This is blocking our month-end close.,shipping_delivery,email,2026-10-25
+TCK-0396,I am locked out of the admin console after changing my password. I have attached a screenshot of the error.,account_access,email,2026-09-02
+TCK-0397,How do I cancel the trial so I am not charged next week? I have been a customer for 6 years but the product no longer fits. This is blocking our month-end close.,cancellation,web_form,2026-11-03
+TCK-0398,The editor freezes when I paste text from Word. The browser is Chrome 120 on macOS.,technical,phone,2026-11-02
+TCK-0399,My parcel is stuck in customs and I have had no update for 14 days. Sent from my iPhone,shipping_delivery,phone,2026-11-08
+TCK-0400,I created a second account with my work email by accident and need it merged. I have tried a different browser and incognito mode.,technical,web_form,2026-09-28
+TCK-0401,My colleague can see the project but I get an access denied error. Our whole team is affected. Please advise.,technical,email,2026-10-24
+TCK-0402,I paid part of order 27342 with a gift card but the balance was charged to my card twice. I would appreciate a quick reply.,billing,email,2026-11-26
+TCK-0403,The QR code for setting up 2FA will not scan. I have tried a different browser and incognito mode.,account_access,email,2026-11-26
+TCK-0404,"I cannot switch to the new login system, it says my account already exists. I need access before a client call at 4pm. Let me know what you need from me.",account_access,email,2026-10-23
+TCK-0405,Please remove me from the mailing list and close the account. This should take effect at the end of the current period. Let me know what you need from me.,cancellation,email,2026-11-24
+TCK-0406,Please close my account and delete my data. This is blocking our month-end close.,cancellation,chat,2026-09-06
+TCK-0407,"I do not want the subscription anymore, please end it today. I do not want to be charged again. Please advise.",cancellation,email,2026-11-06
+TCK-0408,Cancel,cancellation,phone,2026-10-24
+TCK-0409,We were quoted an annual price but are being billed monthly at a higher rate. Can you check what happened?,billing,chat,2026-10-04
+TCK-0410,"I need the order before October 23, is there any way to speed it up? The courier told me to contact you instead. I would appreciate a quick reply.",shipping_delivery,email,2026-09-06
+TCK-0411,Our SSO login loops back to the sign-in page and never opens the dashboard. Please advise.,account_access,phone,2026-10-01
+TCK-0412,"I need the order before January 2, is there any way to speed it up? I need a replacement or a refund.",shipping_delivery,email,2026-09-25
+TCK-0413,Can I change the delivery address before order 92306 ships? The tracking number is 1Z878AA7783763790. Let me know what you need from me.,shipping_delivery,email,2026-09-20
+TCK-0414,Only one of the two boxes in my order arrived. The tracking number is 1Z250AA8864285771.,shipping_delivery,web_form,2026-10-17
+TCK-0415,Tracking says delivered but nothing was left at my door.,shipping_delivery,phone,2026-09-04
+TCK-0416,I get a CORS error when calling the API from our frontend. This happens for every user in our workspace.,technical,email,2026-09-25
+TCK-0417,"My webhook stopped firing 9 days ago, nothing changed on our side.",technical,email,2026-10-02
+TCK-0418,I have decided not to renew and would like confirmation in writing. Sent from my iPhone,cancellation,phone,2026-09-16
+TCK-0419,I was charged twice for order 97538 and only received one confirmation email. Please advise.,billing,web_form,2026-11-13
+TCK-0420,After the update the login screen is blank on my iPhone. I have attached a screenshot of the error. Let me know what you need from me.,account_access,email,2026-10-27
+TCK-0421,Please stop the recurring payment on the card ending 7924. Please refund the difference. Thanks.,billing,chat,2026-11-10
+TCK-0422,I was charged a restocking fee that was not mentioned on the return page. Can you check what happened? This is blocking our month-end close.,billing,email,2026-11-03
+TCK-0423,The editor freezes when I paste text from Word. I would appreciate a quick reply.,technical,email,2026-10-13
+TCK-0424,My order has shown as processing for 9 days with no update.,shipping_delivery,web_form,2026-10-05
+TCK-0425,"I need the order before October 10, is there any way to speed it up? I would appreciate a quick reply.",shipping_delivery,email,2026-09-15
+TCK-0426,"I forgot which email I signed up with, my name is Tom.",account_access,chat,2026-11-11
+TCK-0427,The admin on our account left the company and we cannot transfer ownership. This is blocking our month-end close.,account_access,chat,2026-09-28
+TCK-0428,The app crashes every time I open the reports tab. The browser is Chrome 124 on macOS. Please advise.,technical,email,2026-09-09
+TCK-0429,"I cannot log in, the app says my password is incorrect even after I reset it. Thanks.",account_access,email,2026-11-05
+TCK-0430,I updated my card last week but the renewal payment still failed. This is blocking our month-end close.,billing,email,2026-10-23
+TCK-0433,My colleague can see the project but I get an access denied error. Our whole team is affected.,account_access,email,2026-09-11
+TCK-0434,"My webhook stopped firing 8 days ago, nothing changed on our side.",technical,phone,2026-11-02
+TCK-0435,My order is 11 days late and chat support keeps closing the conversation. This was a gift and the date has passed. Thanks.,shipping_delivery,chat,2026-09-28
+TCK-0436,Charts show no data since this morning.,account_access,email,2026-10-18
+TCK-0437,The fragile sticker was ignored and the glass arrived shattered.,shipping_delivery,chat,2026-10-09
+TCK-0438,Subscription,cancellation,email,2026-10-27
+TCK-0439,How do I cancel the trial so I am not charged next week? I would appreciate a quick reply.,cancellation,phone,2026-10-19
+TCK-0440,"My webhook stopped firing 13 days ago, nothing changed on our side. I have attached the console log.",technical,chat,2026-11-10
+TCK-0441,I changed my email address and the verification link still goes to the old inbox. I need access before a client call at 9am.,account_access,email,2026-11-13
+TCK-0442,I keep getting error ERR_UPLOAD when I export to PDF. Please advise.,technical,email,2026-11-09
+TCK-0444,Bulk delete removed the files but the storage counter did not update.,technical,email,2026-11-09
+TCK-0445,The tracking number does not work on the carrier site.,shipping_delivery,web_form,2026-09-23
+TCK-0446,The driver delivered to the wrong building and signed for it himself.,shipping_delivery,email,2026-09-11
+TCK-0447,Cancel the renewal and refund the unused months. I do not want to be charged again. I would appreciate a quick reply.,cancellation,phone,2026-11-03
+TCK-0448,Can you explain the platform fee line on invoice INV-80575? Thanks.,cancellation,email,2026-09-27
+TCK-0449,The courier marked my order as refused but I never spoke to anyone. The courier told me to contact you instead. Sent from my iPhone,shipping_delivery,web_form,2026-11-09
+TCK-0450,"I do not want the subscription anymore, please end it today. Let me know if you need anything else from me.",cancellation,phone,2026-10-10
+TCK-0451,"We are moving to another vendor, please cancel our annual contract. Let me know if you need anything else from me.",cancellation,phone,2026-09-18
+TCK-0452,My receipt for December is missing the tax breakdown. Happy to send a bank statement if that helps. Let me know what you need from me.,billing,web_form,2026-10-21
+TCK-0453,The 2FA code from my authenticator app is always rejected.,account_access,email,2026-11-14
+TCK-0454,My order was delivered to a neighbour and I have no idea which one. The courier told me to contact you instead. This is blocking our month-end close.,shipping_delivery,chat,2026-10-22
+TCK-0455,Uploads work on wifi but fail on mobile data. The browser is Chrome 123 on macOS.,technical,chat,2026-11-05
+TCK-0456,Please cancel the installation appointment I booked for August 21. I have been a customer for 3 years but the product no longer fits. Thanks.,cancellation,phone,2026-11-03
+TCK-0457,"My invoice and my login are both broken, who do I talk to?",billing,email,2026-09-09
+TCK-0458,"I forgot which email I signed up with, my name is Jonas. Our whole team is affected.",account_access,email,2026-10-23
+TCK-0459,"I need to end the contract early, what are the fees? Please advise.",cancellation,phone,2026-11-04
+TCK-0460,The auto-renewal charged me even though I turned it off in settings. Can you check what happened?,billing,chat,2026-09-25
+TCK-0461,Text in languages other than English shows as empty boxes. I already reinstalled the app. I would appreciate a quick reply.,technical,email,2026-11-02
+TCK-0462,Cancel the renewal and refund the unused months. I have been a customer for 6 years but the product no longer fits. I would appreciate a quick reply.,billing,phone,2026-11-02
+TCK-0463,"My webhook stopped firing 10 days ago, nothing changed on our side. I would appreciate a quick reply.",technical,email,2026-11-14
+TCK-0464,"I do not want the subscription anymore, please end it today. This should take effect at the end of the current period. Please advise.",cancellation,web_form,2026-09-28
+TCK-0465,The editor freezes when I paste text from Word. Let me know what you need from me.,technical,phone,2026-11-05
+TCK-0466,The calendar view is off by one day since the clocks changed.,technical,phone,2026-11-06
+TCK-0467,My October subscription box never arrived. Could you check with the carrier? Please advise.,cancellation,email,2026-11-14
+TCK-0468,I can log in on the website but not in the desktop app. This started after the update on August 17. I would appreciate a quick reply.,account_access,web_form,2026-10-05
+TCK-0469,I have decided not to renew and would like confirmation in writing. This should take effect at the end of the current period. Let me know what you need from me.,cancellation,web_form,2026-11-21
+TCK-0470,I keep getting error ERR_5003 when I export to PDF.,technical,phone,2026-11-20
+TCK-0471,Can I change the delivery address before order 96341 ships? Let me know what you need from me.,shipping_delivery,chat,2026-11-15
+TCK-0472,I was removed from the workspace by mistake and cannot rejoin. Our whole team is affected. Thanks.,account_access,phone,2026-11-24
+TCK-0474,I am being charged for 10 seats but our team only has 6 people. Can you check what happened? Please advise.,billing,email,2026-11-27
+TCK-0475,The mobile app drains the battery even when it is closed. It is reproducible every time.,technical,web_form,2026-09-16
+TCK-0476,The calendar view is off by one day since the clocks changed. I already reinstalled the app. This is blocking our month-end close.,technical,email,2026-10-21
+TCK-0477,After the latest update the mobile app will not open past the splash screen.,technical,web_form,2026-09-06
+TCK-0478,Attachments open in a new tab as a blank page. This happens for every user in our workspace.,technical,email,2026-10-02
+TCK-0479,The referral credit I was promised in November never appeared on my account. Thanks.,billing,chat,2026-11-18
+TCK-0480,Our SSO login loops back to the sign-in page and never opens the dashboard. This is blocking our month-end close.,account_access,chat,2026-09-06
+TCK-0481,I need to take over an account registered under a colleague who has left.,account_access,web_form,2026-10-28
+TCK-0482,Can I cancel before the trial ends and avoid the annual charge?,cancellation,phone,2026-09-01
+TCK-0483,The refund for my returned item has not appeared on my statement after 5 days.,billing,email,2026-10-11
+TCK-0484,"I cannot switch to the new login system, it says my account already exists. Our whole team is affected. Please advise.",account_access,email,2026-11-17
+TCK-0485,The mobile app drains the battery even when it is closed. Let me know what you need from me.,technical,email,2026-10-13
+TCK-0486,Charts show no data since this morning. Let me know what you need from me.,technical,email,2026-09-26
+TCK-0487,I keep getting session expired every few minutes and have to log in again.,account_access,web_form,2026-10-13
+TCK-0488,I keep getting error ERR_UPLOAD when I export to PDF.,technical,chat,2026-09-20
+TCK-0489,My user role changed by itself and now I cannot approve expenses.,account_access,web_form,2026-10-16
+TCK-0490,The page refreshes itself every few seconds while I am typing. I would appreciate a quick reply.,technical,web_form,2026-09-03
+TCK-0491,"Please cancel the duplicate order, I only meant to buy one. Let me know what you need from me.",cancellation,web_form,2026-11-23
+TCK-0492,I am locked out of the admin console after changing my password. I have attached a screenshot of the error. Sent from my iPhone,technical,web_form,2026-11-14
+TCK-0493,"We are moving to another vendor, please cancel our annual contract. This should take effect at the end of the current period. Thanks.",cancellation,chat,2026-09-06
+TCK-0495,The shipping address on the confirmation is my old apartment. The courier told me to contact you instead. Let me know what you need from me.,shipping_delivery,web_form,2026-10-28
+TCK-0496,The delivery was left in the rain and the packaging is soaked through. Let me know what you need from me.,shipping_delivery,phone,2026-10-26
+TCK-0497,My package arrived with the box crushed and the item inside is broken. The tracking number is 1Z794AA6955247915. Please advise.,shipping_delivery,web_form,2026-10-28
+TCK-0498,I keep getting error ERR_UPLOAD when I export to PDF. It is reproducible every time.,technical,email,2026-10-19
+TCK-0499,Our purchase order number is missing from the invoice so procurement will not pay it. Our finance close is on Friday so I need this sorted quickly.,billing,phone,2026-10-20
+TCK-0500,The referral credit I was promised in June never appeared on my account. Please advise.,billing,email,2026-11-07
+TCK-0501,The item shipped to my billing address instead of the delivery address. The courier told me to contact you instead. This is blocking our month-end close.,shipping_delivery,email,2026-09-16
+TCK-0503,The discount code was accepted at checkout but I was charged the full price anyway. Can you check what happened? Please advise.,billing,phone,2026-11-13
+TCK-0505,I was removed from the workspace by mistake and cannot rejoin. This started after the update on July 7. Sent from my iPhone,account_access,email,2026-09-20
+TCK-0506,I paid for express shipping but the order came a week late. The courier told me to contact you instead.,shipping_delivery,phone,2026-10-23
+TCK-0507,I have decided not to renew and would like confirmation in writing. I do not want to be charged again.,cancellation,email,2026-09-26
+TCK-0508,"My webhook stopped firing 16 days ago, nothing changed on our side. The browser is Chrome 120 on macOS. Sent from my iPhone",technical,chat,2026-09-17
+TCK-0509,I was charged twice for order 16057 and only received one confirmation email. This is the second time this month.,billing,web_form,2026-09-10
+TCK-0510,The dashboard takes over a minute to load and then times out. It is reproducible every time.,technical,chat,2026-10-21
+TCK-0511,The time zone setting keeps resetting to UTC after I save. I have attached the console log.,technical,email,2026-11-17
+TCK-0512,Uploads work on wifi but fail on mobile data. Please advise.,technical,web_form,2026-10-12
+TCK-0513,I lost my phone and now I cannot get past two-factor authentication. I need access before a client call at 2pm.,account_access,email,2026-10-14
+TCK-0514,"I would rather pause than cancel, is that possible? I would appreciate a quick reply.",cancellation,email,2026-10-04
+TCK-0515,"The password reset email never arrives, I have checked spam three times. I have attached a screenshot of the error. Thanks.",account_access,chat,2026-10-21
+TCK-0516,The price on my renewal quote does not match what was taken from my account this morning. Thanks.,billing,chat,2026-09-17
+TCK-0517,I need to add a second admin but the invite button is greyed out. This started after the update on June 14. I would appreciate a quick reply.,account_access,email,2026-11-17
+TCK-0518,I am being charged for 10 seats but our team only has 8 people. Our finance close is on Friday so I need this sorted quickly. Thanks.,billing,email,2026-11-04
+TCK-0519,"I cannot log in, the app says my password is incorrect even after I reset it. I have attached a screenshot of the error.",account_access,web_form,2026-10-01
+TCK-0520,The cancellation page gives me an error when I click confirm. I do not want to be charged again. I would appreciate a quick reply.,cancellation,phone,2026-09-15
+TCK-0521,The payment page says my card is declined but my bank confirms the charge went through. This is the second time this month.,billing,email,2026-11-26
+TCK-0522,I see two pending transactions of $9.95 each and only one should exist. This is the second time this month. Let me know what you need from me.,billing,email,2026-10-08
+TCK-0523,"I do not want the subscription anymore, please end it today. This should take effect at the end of the current period. Let me know what you need from me.",cancellation,phone,2026-11-28
+TCK-0524,The shipping address on the confirmation is my old apartment.,shipping_delivery,web_form,2026-10-20
+TCK-0525,Notifications arrive hours late or not at all.,technical,chat,2026-09-23
+TCK-0526,I want to remove the extra storage plan from my account.,cancellation,phone,2026-09-02
+TCK-0527,I am locked out of the admin console after changing my password. This started after the update on December 17. Please advise.,account_access,web_form,2026-11-21
+TCK-0528,The tracking says it left the depot four days ago and then nothing. Let me know what you need from me.,shipping_delivery,chat,2026-11-28
+TCK-0529,Attachments open in a new tab as a blank page. It is reproducible every time.,technical,chat,2026-11-07
+TCK-0530,I updated my card last week but the renewal payment still failed. Our finance close is on Friday so I need this sorted quickly. Thanks.,billing,chat,2026-11-14
+TCK-0531,I received a delivery notification for an order I never placed. The courier told me to contact you instead. This is blocking our month-end close.,shipping_delivery,chat,2026-09-09
+TCK-0532,My user role changed by itself and now I cannot approve expenses. I have tried a different browser and incognito mode. Sent from my iPhone,account_access,chat,2026-09-09
+TCK-0533,The mobile app drains the battery even when it is closed.,technical,phone,2026-10-04
+TCK-0535,"My webhook stopped firing 13 days ago, nothing changed on our side. Please advise.",technical,email,2026-10-15
+TCK-0536,I have decided not to renew and would like confirmation in writing. I do not want to be charged again. This is blocking our month-end close.,cancellation,email,2026-11-22
+TCK-0537,"I received the wrong item, I ordered desk lamp and got ergonomic chair. I would appreciate a quick reply.",shipping_delivery,email,2026-10-21
+TCK-0538,The price on my renewal quote does not match what was taken from my account this morning. This is the second time this month. Sent from my iPhone,billing,chat,2026-10-27
+TCK-0539,I cancelled my plan last week but I was still charged today.,billing,chat,2026-11-19
+TCK-0540,After the latest update the mobile app will not open past the splash screen. This happens for every user in our workspace.,technical,phone,2026-10-17
+TCK-0542,I paid part of order 42087 with a gift card but the balance was charged to my card twice. This is the second time this month. Please advise.,billing,chat,2026-10-09
+TCK-0543,"Delivery keeps being rescheduled, this is the third date. Could you check with the carrier?",shipping_delivery,email,2026-10-08
+TCK-0544,Please close my account and delete my data. This should take effect at the end of the current period. Please advise.,cancellation,chat,2026-11-02
+TCK-0545,My invoice for order 16572 shows $99.95 but the checkout page said $79.99. Our finance close is on Friday so I need this sorted quickly.,billing,email,2026-09-23
+TCK-0546,The app crashes every time I open the reports tab.,technical,email,2026-11-26
+TCK-0547,2FA,account_access,phone,2026-10-24
+TCK-0548,I was charged twice for order 53719 and only received one confirmation email. Please advise.,billing,web_form,2026-10-14
+TCK-0549,"Our finance team will not approve the renewal, so cancel the contract. Let me know what you need from me.",cancellation,email,2026-09-11
+TCK-0550,The save button does nothing and the console shows ERR_UPLOAD. The browser is Chrome 118 on macOS. I would appreciate a quick reply.,technical,email,2026-10-27
+TCK-0551,"I signed up by mistake with the wrong email, please cancel that account. Let me know if you need anything else from me. Let me know what you need from me.",cancellation,phone,2026-11-17
+TCK-0552,My user role changed by itself and now I cannot approve expenses. This is blocking our month-end close.,account_access,email,2026-11-01
+TCK-0553,I am locked out of the admin console after changing my password. I need access before a client call at 9am. Sent from my iPhone,account_access,email,2026-09-01
+TCK-0554,"Thinking about upgrading, what does the pro plan include?",billing,email,2026-11-03
+TCK-0555,Can you explain the platform fee line on invoice INV-72021?,billing,chat,2026-09-22
+TCK-0556,My August subscription box never arrived. I need a replacement or a refund. Thanks.,shipping_delivery,phone,2026-09-07
+TCK-0557,The time zone setting keeps resetting to UTC after I save. The browser is Chrome 123 on macOS. Please advise.,technical,email,2026-11-25
+TCK-0558,The save button does nothing and the console shows E-1042. This happens for every user in our workspace. This is blocking our month-end close.,technical,phone,2026-09-02
+TCK-0559,I need to reduce our plan from 10 seats down to 3. This is blocking our month-end close.,cancellation,email,2026-10-10
+TCK-0560,"Our finance team will not approve the renewal, so cancel the contract.",cancellation,chat,2026-10-13
+TCK-0561,"I need the order before May 25, is there any way to speed it up? The tracking number is 1Z528AA5150090143. Thanks.",shipping_delivery,email,2026-10-16
+TCK-0562,"I want to stop the monthly box, the last two were disappointing. Please confirm when it is done.",cancellation,email,2026-09-05
+TCK-0563,The editor freezes when I paste text from Word. Sent from my iPhone,technical,email,2026-10-18
+TCK-0564,The discount code was accepted at checkout but I was charged the full price anyway. Our finance close is on Friday so I need this sorted quickly. Thanks.,billing,chat,2026-10-07
+TCK-0565,Can I cancel just one item from order 86344?,cancellation,chat,2026-11-19
+TCK-0566,I need to reduce our plan from 5 seats down to 3. This should take effect at the end of the current period.,cancellation,web_form,2026-11-07
+TCK-0567,My account was flagged for suspicious activity and I cannot verify it. Our whole team is affected.,account_access,chat,2026-10-05
+TCK-0568,Please remove me from the mailing list and close the account. Let me know if you need anything else from me. This is blocking our month-end close.,cancellation,email,2026-11-27
+TCK-0569,After the update the login screen is blank on my iPhone. This started after the update on November 9. Sent from my iPhone,account_access,chat,2026-10-16
+TCK-0570,CSV import says 7 rows imported but the table stays empty. I would appreciate a quick reply.,technical,phone,2026-09-28
+TCK-0571,Uploads work on wifi but fail on mobile data. This happens for every user in our workspace.,technical,phone,2026-10-11
+TCK-0572,I keep getting error 500 when I export to PDF. I already reinstalled the app. I would appreciate a quick reply.,technical,email,2026-10-22
+TCK-0573,I cancelled the add-on but I am still being billed $79.00 every month. Sent from my iPhone,billing,email,2026-09-21
+TCK-0574,Please stop the recurring payment on the card ending 6617. Happy to send a bank statement if that helps. Please advise.,billing,web_form,2026-09-15
+TCK-0575,"I need the order before October 21, is there any way to speed it up? The tracking number is 1Z587AA3153356179.",shipping_delivery,phone,2026-11-21
+TCK-0576,I need a VAT invoice for order 67912 for our accounting records. This is blocking our month-end close.,billing,email,2026-10-27
+TCK-0577,Cancel the renewal and refund the unused months. Let me know if you need anything else from me. Please advise.,cancellation,email,2026-10-08
+TCK-0578,"I want to stop the monthly box, the last two were disappointing.",cancellation,phone,2026-10-26
+TCK-0579,Can you explain the platform fee line on invoice INV-74032? Can you check what happened?,billing,phone,2026-09-01
+TCK-0580,The parcel was left on the doorstep of a building with no secure entry. This was a gift and the date has passed.,shipping_delivery,email,2026-09-26
+TCK-0581,My account is locked after 7 failed login attempts and I cannot unlock it. Our whole team is affected. I would appreciate a quick reply.,account_access,email,2026-11-12
+TCK-0582,We were quoted an annual price but are being billed monthly at a higher rate. Can you check what happened? Please advise.,billing,email,2026-09-22
+TCK-0583,My colleague can see the project but I get an access denied error. This is blocking our month-end close.,account_access,web_form,2026-10-13
+TCK-0584,Where is my refund?,billing,email,2026-10-10
+TCK-0585,The bulk edit silently drops every row after the first hundred. It is reproducible every time. Sent from my iPhone,technical,email,2026-11-15
+TCK-0586,The login page keeps redirecting me to a page that does not exist. I need access before a client call at 4pm. I would appreciate a quick reply.,account_access,email,2026-09-28
+TCK-0588,I see two pending transactions of $9.95 each and only one should exist. This is the second time this month. Please advise.,billing,phone,2026-10-12
+TCK-0589,Notifications arrive hours late or not at all. I have attached the console log. Let me know what you need from me.,technical,phone,2026-11-21
+TCK-0590,I see two pending transactions of $29.99 each and only one should exist. Happy to send a bank statement if that helps. This is blocking our month-end close.,billing,email,2026-10-28
+TCK-0591,The parcel was left on the doorstep of a building with no secure entry. Could you check with the carrier? Please advise.,shipping_delivery,web_form,2026-09-08
+TCK-0592,My subscription renewed at $129.95 instead of the $49.95 I was quoted. Please refund the difference. Thanks.,billing,email,2026-10-11
+TCK-0593,"I forgot which email I signed up with, my name is Maya. Please advise.",account_access,phone,2026-11-22
+TCK-0594,The verification SMS arrives so late that the code has already expired. Sent from my iPhone,account_access,email,2026-10-15
+TCK-0595,The courier says they attempted delivery but nobody rang the bell. This was a gift and the date has passed. Thanks.,shipping_delivery,email,2026-09-16
+TCK-0596,The mobile app drains the battery even when it is closed. It is reproducible every time. Let me know what you need from me.,technical,phone,2026-11-22
+TCK-0597,The verification SMS arrives so late that the code has already expired.,account_access,chat,2026-10-21
+TCK-0598,My order has shown as processing for 8 days with no update. Could you check with the carrier? Let me know what you need from me.,shipping_delivery,chat,2026-09-28
+TCK-0599,The save button does nothing and the console shows E-1042. This happens for every user in our workspace. Please advise.,technical,web_form,2026-11-20
+TCK-0600,The payment page says my card is declined but my bank confirms the charge went through. Please refund the difference. Sent from my iPhone,billing,chat,2026-10-15
+TCK-0601,"Please cancel order 84747, I ordered it by mistake. Let me know what you need from me.",cancellation,email,2026-09-09
+TCK-0602,The admin on our account left the company and we cannot transfer ownership. I have attached a screenshot of the error. I would appreciate a quick reply.,account_access,email,2026-11-05
+TCK-0603,My order was delivered to a neighbour and I have no idea which one. Let me know what you need from me.,shipping_delivery,chat,2026-09-08
+TCK-0605,I cancelled the add-on but I am still being billed $29.95 every month. Happy to send a bank statement if that helps. Please advise.,billing,web_form,2026-11-02
+TCK-0606,"Delivery keeps being rescheduled, this is the third date. Please advise.",shipping_delivery,web_form,2026-11-04
+TCK-0607,I cancelled the add-on but I am still being billed $24.99 every month. Please refund the difference. This is blocking our month-end close.,billing,phone,2026-09-24
+TCK-0609,Sync is stuck at uploading and never finishes. Thanks.,technical,phone,2026-10-26
+TCK-0610,Uploads work on wifi but fail on mobile data. I already reinstalled the app. Please advise.,technical,phone,2026-09-18
+TCK-0611,"I need to end the contract early, what are the fees? I already cancelled once and it did not work. Sent from my iPhone",cancellation,chat,2026-11-18
+TCK-0612,My package arrived with the box crushed and the item inside is broken. This is blocking our month-end close.,shipping_delivery,email,2026-09-21
+TCK-0614,The fragile sticker was ignored and the glass arrived shattered. I would appreciate a quick reply.,shipping_delivery,chat,2026-11-05
+TCK-0615,Tracking says delivered but nothing was left at my door. Let me know what you need from me.,shipping_delivery,email,2026-09-11
+TCK-0617,"We are moving to another vendor, please cancel our annual contract.",cancellation,web_form,2026-11-27
+TCK-0618,The delivery was left in the rain and the packaging is soaked through. Please advise.,shipping_delivery,email,2026-10-19
+TCK-0619,I cancelled the add-on but I am still being billed $59.95 every month. Can you check what happened? This is blocking our month-end close.,billing,web_form,2026-09-22
+TCK-0620,The mobile app drains the battery even when it is closed. Sent from my iPhone,technical,phone,2026-10-17
+TCK-0621,I received a delivery notification for an order I never placed. Let me know what you need from me.,shipping_delivery,email,2026-09-11
+TCK-0622,CSV import says 9 rows imported but the table stays empty. I already reinstalled the app. Let me know what you need from me.,technical,phone,2026-11-28
+TCK-0623,The app crashes every time I open the reports tab. I already reinstalled the app.,account_access,web_form,2026-11-07
+TCK-0624,There is a charge of $24.50 on my card from you that I do not recognise. Please refund the difference.,billing,email,2026-10-09

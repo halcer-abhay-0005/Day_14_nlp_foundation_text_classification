@@ -1,0 +1,12 @@
+rows in: 624
+label spellings canonicalised to: account_access, billing, cancellation, shipping_delivery, technical
+dropped 4 blank/placeholder descriptions: ['TCK-0102', 'TCK-0245', 'TCK-0534', 'TCK-0587']
+dropped 14 exact duplicate tickets
+conflicting duplicate dropped entirely (tie): 'After the update the login screen is blank on my iPhone. Thanks.'
+conflicting duplicate dropped entirely (tie): 'Bulk delete removed the files but the storage counter did not update. '
+conflicting duplicate dropped entirely (tie): 'Filtering by tag returns results from other tags as well. Please advis'
+conflicting duplicate dropped entirely (tie): 'Password'
+conflicting duplicate dropped entirely (tie): 'Please stop the recurring payment on the card ending 7291. Please refu'
+conflicting duplicate dropped entirely (tie): 'The courier says they attempted delivery but nobody rang the bell. Sen'
+dropped 12 rows while resolving conflicting duplicates
+rows out: 594

@@ -1,0 +1,20 @@
+TF-IDF (unigrams, stop words removed, min_df=2, IDs/URLs masked)
++ logistic regression, class_weight='balanced', C=2.0, seed=42, 75/25 stratified holdout
+
+                   precision    recall  f1-score   support
+
+   account_access      0.935     0.967     0.951        30
+          billing      0.966     0.903     0.933        31
+     cancellation      0.929     0.897     0.912        29
+shipping_delivery      0.906     1.000     0.951        29
+        technical      0.966     0.933     0.949        30
+
+         accuracy                          0.940       149
+        macro avg      0.940     0.940     0.939       149
+     weighted avg      0.941     0.940     0.939       149
+
+Macro F1:            0.9393
+Weighted F1:         0.9393
+Accuracy:            0.9396
+Balanced accuracy:   0.9400
+5-fold CV macro F1:  0.9393 +/- 0.0115

@@ -1,0 +1,150 @@
+ticket_id,description,label,predicted,correct,p_account_access,p_billing,p_cancellation,p_shipping_delivery,p_technical
+TCK-0325,There is a charge of $59.00 on my card from you that I do not recognise. Sent from my iPhone,billing,billing,True,0.0871,0.73,0.0689,0.0477,0.0663
+TCK-0127,The courier says they attempted delivery but nobody rang the bell. Could you check with the carrier? I would appreciate a quick reply.,shipping_delivery,shipping_delivery,True,0.0429,0.035,0.0289,0.8556,0.0375
+TCK-0054,I was double charged for the same order and now the courier says it is lost.,billing,shipping_delivery,False,0.0543,0.2618,0.0439,0.5983,0.0417
+TCK-0134,Tracking says delivered but nothing was left at my door. This was a gift and the date has passed. I would appreciate a quick reply.,shipping_delivery,shipping_delivery,True,0.0818,0.0404,0.0418,0.7815,0.0545
+TCK-0374,My account was flagged for suspicious activity and I cannot verify it.,account_access,account_access,True,0.6592,0.0929,0.0864,0.0638,0.0977
+TCK-0318,I get a CORS error when calling the API from our frontend. It is reproducible every time. Thanks.,technical,technical,True,0.0881,0.0518,0.0444,0.0368,0.779
+TCK-0042,"I signed up by mistake with the wrong email, please cancel that account. I already cancelled once and it did not work. Let me know what you need from me.",cancellation,cancellation,True,0.0519,0.0287,0.8534,0.0294,0.0365
+TCK-0462,Cancel the renewal and refund the unused months. I have been a customer for 6 years but the product no longer fits. I would appreciate a quick reply.,billing,cancellation,False,0.0399,0.0896,0.7932,0.0379,0.0394
+TCK-0014,"I need the order before August 22, is there any way to speed it up? I have attached photos of the box. Sent from my iPhone",shipping_delivery,shipping_delivery,True,0.1082,0.0623,0.0638,0.7013,0.0644
+TCK-0123,I am being charged for 15 seats but our team only has 6 people. Happy to send a bank statement if that helps. Let me know what you need from me.,cancellation,billing,False,0.0329,0.8087,0.0856,0.0315,0.0413
+TCK-0542,I paid part of order 42087 with a gift card but the balance was charged to my card twice. This is the second time this month. Please advise.,billing,billing,True,0.0184,0.8991,0.0211,0.0362,0.0252
+TCK-0138,The package tracking link leads to a 404 page.,shipping_delivery,shipping_delivery,True,0.2361,0.1142,0.1009,0.423,0.1258
+TCK-0103,"I cannot log in, the app says my password is incorrect even after I reset it. I already tried clearing cookies and the cache.",account_access,account_access,True,0.86,0.025,0.0198,0.0283,0.0668
+TCK-0563,The editor freezes when I paste text from Word. Sent from my iPhone,technical,technical,True,0.0825,0.0628,0.0577,0.0479,0.7491
+TCK-0428,The app crashes every time I open the reports tab. The browser is Chrome 124 on macOS. Please advise.,technical,technical,True,0.069,0.0289,0.0191,0.0223,0.8607
+TCK-0517,I need to add a second admin but the invite button is greyed out. This started after the update on June 14. I would appreciate a quick reply.,account_access,account_access,True,0.6285,0.0986,0.0807,0.0999,0.0923
+TCK-0493,"We are moving to another vendor, please cancel our annual contract. This should take effect at the end of the current period. Thanks.",cancellation,cancellation,True,0.0196,0.0167,0.9276,0.0145,0.0217
+TCK-0369,The desktop app shows a blank white window on launch. This is blocking our month-end close.,technical,technical,True,0.282,0.0934,0.134,0.0653,0.4253
+TCK-0433,My colleague can see the project but I get an access denied error. Our whole team is affected.,account_access,account_access,True,0.5301,0.0648,0.0441,0.0434,0.3176
+TCK-0316,The refund was issued as store credit when I asked for it to go back to my card. I have attached the receipt.,billing,billing,True,0.0908,0.573,0.1556,0.0807,0.1
+TCK-0457,"My invoice and my login are both broken, who do I talk to?",billing,account_access,False,0.4684,0.2392,0.0713,0.1002,0.121
+TCK-0260,The shipping address on the confirmation is my old apartment. This was a gift and the date has passed. I would appreciate a quick reply.,shipping_delivery,shipping_delivery,True,0.0951,0.1231,0.1049,0.5836,0.0934
+TCK-0360,I keep getting session expired every few minutes and have to log in again. This is blocking our month-end close.,account_access,account_access,True,0.6296,0.0731,0.1114,0.0541,0.1318
+TCK-0228,The tracking number does not work on the carrier site. The tracking number is 1Z133AA3598862507. I would appreciate a quick reply.,shipping_delivery,shipping_delivery,True,0.0437,0.0413,0.051,0.8077,0.0562
+TCK-0043,The desktop app shows a blank white window on launch.,technical,technical,True,0.2793,0.0644,0.0493,0.0574,0.5496
+TCK-0583,My colleague can see the project but I get an access denied error. This is blocking our month-end close.,account_access,account_access,True,0.3751,0.094,0.1448,0.0679,0.3182
+TCK-0578,"I want to stop the monthly box, the last two were disappointing.",cancellation,cancellation,True,0.0915,0.0953,0.5287,0.1831,0.1015
+TCK-0478,Attachments open in a new tab as a blank page. This happens for every user in our workspace.,technical,technical,True,0.1649,0.0512,0.0364,0.0358,0.7117
+TCK-0429,"I cannot log in, the app says my password is incorrect even after I reset it. Thanks.",account_access,account_access,True,0.7257,0.0407,0.0381,0.0442,0.1513
+TCK-0479,The referral credit I was promised in November never appeared on my account. Thanks.,billing,billing,True,0.1652,0.496,0.1329,0.0799,0.1261
+TCK-0159,The currency switched to GBP on my last invoice without any notice. Please refund the difference. Let me know what you need from me.,billing,billing,True,0.0568,0.4996,0.2581,0.0991,0.0863
+TCK-0622,CSV import says 9 rows imported but the table stays empty. I already reinstalled the app. Let me know what you need from me.,technical,technical,True,0.1226,0.0572,0.0664,0.0827,0.6711
+TCK-0192,The courier marked my order as refused but I never spoke to anyone.,cancellation,shipping_delivery,False,0.0268,0.0435,0.0275,0.8714,0.0308
+TCK-0180,"I forgot which email I signed up with, my name is Maya. I need access before a client call at 2pm.",account_access,account_access,True,0.8436,0.0388,0.0419,0.0365,0.0392
+TCK-0389,PDF export cuts off the last column of every table. Let me know what you need from me.,technical,technical,True,0.1514,0.0783,0.1433,0.1289,0.498
+TCK-0547,2FA,account_access,account_access,True,0.6823,0.0801,0.0618,0.076,0.0998
+TCK-0137,The driver delivered to the wrong building and signed for it himself. I need a replacement or a refund. Thanks.,shipping_delivery,shipping_delivery,True,0.06,0.0712,0.0869,0.7341,0.0478
+TCK-0008,"Invoices are still going to my old billing email, please update it. Can you check what happened?",billing,billing,True,0.0776,0.7856,0.0252,0.0619,0.0496
+TCK-0345,My order is 4 days late and chat support keeps closing the conversation. I have attached photos of the box. I would appreciate a quick reply.,shipping_delivery,shipping_delivery,True,0.0496,0.0347,0.0509,0.7988,0.066
+TCK-0153,"I cannot accept the invite, it says the invitation expired. This started after the update on November 5. Please advise.",account_access,account_access,True,0.7641,0.0634,0.0297,0.0912,0.0517
+TCK-0418,I have decided not to renew and would like confirmation in writing. Sent from my iPhone,cancellation,cancellation,True,0.0903,0.1325,0.6465,0.0606,0.0701
+TCK-0335,Tracking says delivered but nothing was left at my door. Could you check with the carrier? Thanks.,shipping_delivery,shipping_delivery,True,0.0457,0.0333,0.0199,0.8727,0.0284
+TCK-0566,I need to reduce our plan from 5 seats down to 3. This should take effect at the end of the current period.,cancellation,cancellation,True,0.0432,0.1051,0.7613,0.0442,0.0462
+TCK-0212,I was charged twice for order 19305 and only received one confirmation email.,billing,billing,True,0.0372,0.8208,0.0496,0.0676,0.0247
+TCK-0598,My order has shown as processing for 8 days with no update. Could you check with the carrier? Let me know what you need from me.,shipping_delivery,shipping_delivery,True,0.0181,0.0296,0.0224,0.9015,0.0284
+TCK-0128,The time zone setting keeps resetting to UTC after I save.,technical,technical,True,0.1036,0.0889,0.0587,0.0967,0.6521
+TCK-0505,I was removed from the workspace by mistake and cannot rejoin. This started after the update on July 7. Sent from my iPhone,account_access,account_access,True,0.5373,0.0803,0.1146,0.078,0.1898
+TCK-0490,The page refreshes itself every few seconds while I am typing. I would appreciate a quick reply.,technical,cancellation,False,0.2436,0.1583,0.2451,0.1401,0.213
+TCK-0064,"I signed up by mistake with the wrong email, please cancel that account. I already cancelled once and it did not work. I would appreciate a quick reply.",cancellation,cancellation,True,0.0906,0.0344,0.805,0.0299,0.04
+TCK-0201,Why does my bill show a late fee when the payment went out on April 14? Let me know what you need from me.,billing,billing,True,0.0657,0.5019,0.1274,0.16,0.1451
+TCK-0002,"Please remove the phone number from my 2FA, I no longer have that SIM. This started after the update on February 8. This is blocking our month-end close.",account_access,account_access,True,0.7177,0.0635,0.1085,0.0645,0.0457
+TCK-0238,The calendar view is off by one day since the clocks changed. The browser is Chrome 122 on macOS.,technical,technical,True,0.061,0.0447,0.036,0.0573,0.801
+TCK-0234,My receipt for May is missing the tax breakdown. Our finance close is on Friday so I need this sorted quickly. This is blocking our month-end close.,billing,billing,True,0.0621,0.7111,0.1056,0.0573,0.064
+TCK-0435,My order is 11 days late and chat support keeps closing the conversation. This was a gift and the date has passed. Thanks.,shipping_delivery,shipping_delivery,True,0.0651,0.0681,0.0715,0.6985,0.0968
+TCK-0407,"I do not want the subscription anymore, please end it today. I do not want to be charged again. Please advise.",cancellation,cancellation,True,0.0376,0.098,0.7664,0.0533,0.0447
+TCK-0199,Attachments open in a new tab as a blank page. It worked fine last week. I would appreciate a quick reply.,technical,technical,True,0.1581,0.0689,0.0666,0.055,0.6513
+TCK-0262,How do I cancel the trial so I am not charged next week? This should take effect at the end of the current period. This is blocking our month-end close.,cancellation,cancellation,True,0.0148,0.0384,0.9147,0.0139,0.0182
+TCK-0229,I received a delivery notification for an order I never placed. Please advise.,shipping_delivery,shipping_delivery,True,0.033,0.0572,0.0304,0.8473,0.0321
+TCK-0158,"Please cancel order 85047, I ordered it by mistake.",cancellation,cancellation,True,0.0332,0.0534,0.8035,0.0799,0.03
+TCK-0512,Uploads work on wifi but fail on mobile data. Please advise.,technical,technical,True,0.0559,0.0527,0.0737,0.0604,0.7573
+TCK-0010,Please close my account and delete my data. Please advise.,cancellation,cancellation,True,0.1904,0.1274,0.3895,0.0698,0.223
+TCK-0552,My user role changed by itself and now I cannot approve expenses. This is blocking our month-end close.,account_access,account_access,True,0.4522,0.1027,0.1788,0.0873,0.179
+TCK-0567,My account was flagged for suspicious activity and I cannot verify it. Our whole team is affected.,account_access,account_access,True,0.7532,0.0739,0.0521,0.0389,0.0819
+TCK-0131,Please remove me from the mailing list and close the account.,cancellation,cancellation,True,0.1802,0.101,0.5563,0.0632,0.0993
+TCK-0529,Attachments open in a new tab as a blank page. It is reproducible every time.,technical,technical,True,0.1969,0.065,0.0359,0.0339,0.6683
+TCK-0483,The refund for my returned item has not appeared on my statement after 5 days.,billing,billing,True,0.0663,0.5126,0.123,0.2013,0.0968
+TCK-0301,I lost my phone and now I cannot get past two-factor authentication. I have tried a different browser and incognito mode. Sent from my iPhone,account_access,account_access,True,0.6456,0.0568,0.0573,0.0514,0.1889
+TCK-0284,"I want to stop the monthly box, the last two were disappointing. I would appreciate a quick reply.",cancellation,cancellation,True,0.0947,0.0739,0.5547,0.1785,0.0983
+TCK-0184,My package arrived with the box crushed and the item inside is broken. This was a gift and the date has passed. Sent from my iPhone,shipping_delivery,shipping_delivery,True,0.0727,0.0624,0.0646,0.7345,0.0659
+TCK-0215,My order 28714 was supposed to arrive on October 22 and tracking has not moved since.,shipping_delivery,shipping_delivery,True,0.0825,0.1561,0.0957,0.5282,0.1375
+TCK-0287,The admin on our account left the company and we cannot transfer ownership. I would appreciate a quick reply.,account_access,account_access,True,0.7097,0.0589,0.0885,0.0799,0.063
+TCK-0545,My invoice for order 16572 shows $99.95 but the checkout page said $79.99. Our finance close is on Friday so I need this sorted quickly.,billing,billing,True,0.0334,0.8352,0.0461,0.0413,0.044
+TCK-0072,The parcel was left on the doorstep of a building with no secure entry. Please advise.,shipping_delivery,shipping_delivery,True,0.0773,0.0575,0.0423,0.7628,0.0601
+TCK-0355,I want to cancel the add-on but keep the main subscription. This is blocking our month-end close.,cancellation,cancellation,True,0.0238,0.027,0.8999,0.026,0.0232
+TCK-0497,My package arrived with the box crushed and the item inside is broken. The tracking number is 1Z794AA6955247915. Please advise.,shipping_delivery,shipping_delivery,True,0.0352,0.0338,0.0382,0.8611,0.0318
+TCK-0065,Please remove me from the mailing list and close the account. Please advise.,cancellation,cancellation,True,0.1734,0.1158,0.5503,0.0714,0.0892
+TCK-0513,I lost my phone and now I cannot get past two-factor authentication. I need access before a client call at 2pm.,account_access,account_access,True,0.5676,0.0778,0.0832,0.0896,0.1818
+TCK-0003,asdfasdf,technical,technical,True,0.2238,0.1915,0.1479,0.1649,0.272
+TCK-0092,"I need the order before October 18, is there any way to speed it up?",shipping_delivery,shipping_delivery,True,0.0642,0.0827,0.0669,0.7157,0.0705
+TCK-0365,Our purchase order number is missing from the invoice so procurement will not pay it. Please refund the difference. This is blocking our month-end close.,billing,billing,True,0.0615,0.736,0.079,0.0903,0.0332
+TCK-0247,Can you explain the platform fee line on invoice INV-50538? Let me know what you need from me.,billing,billing,True,0.0469,0.5818,0.2425,0.0552,0.0737
+TCK-0522,I see two pending transactions of $9.95 each and only one should exist. This is the second time this month. Let me know what you need from me.,billing,billing,True,0.078,0.5394,0.0842,0.0809,0.2175
+TCK-0058,We were quoted an annual price but are being billed monthly at a higher rate. Thanks.,billing,billing,True,0.0954,0.6072,0.1168,0.066,0.1146
+TCK-0266,"I cannot accept the invite, it says the invitation expired. I have tried a different browser and incognito mode. I would appreciate a quick reply.",account_access,account_access,True,0.7817,0.0334,0.0401,0.0502,0.0947
+TCK-0210,The delivery estimate changed three times after I paid for next-day. I would appreciate a quick reply.,shipping_delivery,shipping_delivery,True,0.0963,0.0556,0.0713,0.6125,0.1644
+TCK-0190,I want to cancel the add-on but keep the main subscription.,cancellation,cancellation,True,0.0298,0.029,0.8684,0.0375,0.0353
+TCK-0596,The mobile app drains the battery even when it is closed. It is reproducible every time. Let me know what you need from me.,technical,technical,True,0.0527,0.0369,0.0426,0.0417,0.826
+TCK-0146,"I cannot switch to the new login system, it says my account already exists. Our whole team is affected. I would appreciate a quick reply.",account_access,account_access,True,0.7924,0.0356,0.0359,0.0309,0.1051
+TCK-0020,After the latest update the mobile app will not open past the splash screen. I would appreciate a quick reply.,technical,technical,True,0.1326,0.0403,0.0448,0.0548,0.7275
+TCK-0291,I would like to cancel the warranty plan I added at checkout. I already cancelled once and it did not work. Thanks.,cancellation,cancellation,True,0.0253,0.0502,0.85,0.0226,0.0518
+TCK-0456,Please cancel the installation appointment I booked for August 21. I have been a customer for 3 years but the product no longer fits. Thanks.,cancellation,cancellation,True,0.0768,0.0891,0.7021,0.0549,0.0771
+TCK-0052,The tracking number does not work on the carrier site. The courier told me to contact you instead. Let me know what you need from me.,shipping_delivery,shipping_delivery,True,0.0113,0.0186,0.0205,0.9235,0.0261
+TCK-0075,I am being charged for 10 seats but our team only has 6 people. Thanks.,billing,billing,True,0.0833,0.6907,0.1024,0.0431,0.0804
+TCK-0231,The courier says they attempted delivery but nobody rang the bell. I have attached photos of the box.,shipping_delivery,shipping_delivery,True,0.0417,0.0249,0.0203,0.877,0.0361
+TCK-0368,I was charged twice for order 33509 and only received one confirmation email. Let me know what you need from me.,billing,billing,True,0.0353,0.6937,0.1105,0.1199,0.0406
+TCK-0390,We were quoted an annual price but are being billed monthly at a higher rate. This is the second time this month. I would appreciate a quick reply.,billing,billing,True,0.0971,0.6116,0.0948,0.0609,0.1356
+TCK-0165,The order was split into two shipments and I only got tracking for one. I would appreciate a quick reply.,shipping_delivery,shipping_delivery,True,0.062,0.0506,0.0711,0.7508,0.0654
+TCK-0004,I updated my card last week but the renewal payment still failed. I have attached the receipt. Please advise.,billing,billing,True,0.0432,0.8509,0.031,0.0321,0.0428
+TCK-0347,Sync is stuck at uploading and never finishes. This happens for every user in our workspace.,account_access,technical,False,0.0489,0.0341,0.0264,0.0401,0.8506
+TCK-0242,The package was returned to sender but I never got a reason or a refund. Could you check with the carrier?,shipping_delivery,shipping_delivery,True,0.0481,0.1107,0.0385,0.7477,0.055
+TCK-0085,My subscription renewed at $79.99 instead of the $29.95 I was quoted. Let me know what you need from me.,billing,billing,True,0.07,0.4779,0.1641,0.1539,0.1341
+TCK-0073,My colleague can see the project but I get an access denied error.,account_access,account_access,True,0.4014,0.0723,0.0648,0.0649,0.3966
+TCK-0492,I am locked out of the admin console after changing my password. I have attached a screenshot of the error. Sent from my iPhone,technical,account_access,False,0.9108,0.0165,0.0156,0.0145,0.0425
+TCK-0196,I need to downgrade from the Starter plan to the free tier at the end of this period. I would appreciate a quick reply.,cancellation,cancellation,True,0.0745,0.0808,0.6952,0.0787,0.0708
+TCK-0466,The calendar view is off by one day since the clocks changed.,technical,technical,True,0.1202,0.0896,0.0691,0.1202,0.6008
+TCK-0195,The app crashes every time I open the reports tab. It worked fine last week.,technical,technical,True,0.0803,0.0415,0.0243,0.0284,0.8255
+TCK-0133,"I need the order before February 26, is there any way to speed it up? Let me know what you need from me.",shipping_delivery,shipping_delivery,True,0.0425,0.0589,0.1167,0.6983,0.0836
+TCK-0310,The magic link in the email says it has already been used. Thanks.,account_access,account_access,True,0.7221,0.0791,0.0577,0.0549,0.0862
+TCK-0257,"I would rather pause than cancel, is that possible? I already cancelled once and it did not work. Let me know what you need from me.",cancellation,cancellation,True,0.0144,0.0193,0.8853,0.0282,0.0528
+TCK-0296,After the update the login screen is blank on my iPhone. I already tried clearing cookies and the cache. Please advise.,account_access,account_access,True,0.8724,0.0312,0.0234,0.0313,0.0417
+TCK-0467,My October subscription box never arrived. Could you check with the carrier? Please advise.,cancellation,shipping_delivery,False,0.0285,0.0545,0.0501,0.8333,0.0337
+TCK-0561,"I need the order before May 25, is there any way to speed it up? The tracking number is 1Z528AA5150090143. Thanks.",shipping_delivery,shipping_delivery,True,0.0399,0.0396,0.058,0.8282,0.0343
+TCK-0620,The mobile app drains the battery even when it is closed. Sent from my iPhone,technical,technical,True,0.1299,0.0694,0.0657,0.0562,0.6787
+TCK-0139,Why does my bill show a late fee when the payment went out on April 8? Please refund the difference. This is blocking our month-end close.,billing,billing,True,0.0359,0.8006,0.0797,0.045,0.0388
+TCK-0286,The tracking number does not work on the carrier site. Could you check with the carrier?,shipping_delivery,shipping_delivery,True,0.03,0.0598,0.026,0.837,0.0472
+TCK-0525,Notifications arrive hours late or not at all.,technical,technical,True,0.0905,0.0698,0.0566,0.0821,0.7011
+TCK-0185,I cancelled the add-on but I am still being billed $9.99 every month.,billing,billing,True,0.0611,0.7692,0.071,0.0456,0.0531
+TCK-0113,Our nightly job fails at the authentication step with a token error. I have attached the console log.,technical,technical,True,0.0987,0.0295,0.0225,0.0288,0.8205
+TCK-0083,"I would rather pause than cancel, is that possible? I do not want to be charged again. I would appreciate a quick reply.",cancellation,cancellation,True,0.0253,0.0385,0.8807,0.0277,0.0278
+TCK-0580,The parcel was left on the doorstep of a building with no secure entry. This was a gift and the date has passed.,shipping_delivery,shipping_delivery,True,0.0717,0.0557,0.0374,0.7717,0.0635
+TCK-0160,Can I change the delivery address before order 67619 ships? This was a gift and the date has passed. Thanks.,shipping_delivery,shipping_delivery,True,0.0466,0.0847,0.0525,0.7668,0.0495
+TCK-0599,The save button does nothing and the console shows E-1042. This happens for every user in our workspace. Please advise.,technical,technical,True,0.0767,0.1131,0.0525,0.0562,0.7015
+TCK-0519,"I cannot log in, the app says my password is incorrect even after I reset it. I have attached a screenshot of the error.",account_access,account_access,True,0.8319,0.0202,0.0145,0.0243,0.1091
+TCK-0097,I am locked out of the admin console after changing my password. Our whole team is affected. This is blocking our month-end close.,account_access,account_access,True,0.8351,0.0427,0.046,0.0228,0.0533
+TCK-0557,The time zone setting keeps resetting to UTC after I save. The browser is Chrome 123 on macOS. Please advise.,technical,technical,True,0.0591,0.0535,0.036,0.0567,0.7947
+TCK-0013,My colleague can see the project but I get an access denied error. I need access before a client call at 11am. Thanks.,account_access,account_access,True,0.4958,0.0655,0.0891,0.0672,0.2824
+TCK-0030,Please cancel my membership effective immediately. This is blocking our month-end close.,cancellation,cancellation,True,0.0492,0.045,0.8202,0.0376,0.048
+TCK-0411,Our SSO login loops back to the sign-in page and never opens the dashboard. Please advise.,account_access,account_access,True,0.559,0.1232,0.0715,0.0727,0.1736
+TCK-0495,The shipping address on the confirmation is my old apartment. The courier told me to contact you instead. Let me know what you need from me.,shipping_delivery,shipping_delivery,True,0.0285,0.055,0.0539,0.8186,0.0441
+TCK-0533,The mobile app drains the battery even when it is closed.,technical,technical,True,0.0918,0.0588,0.0451,0.0514,0.7529
+TCK-0148,The currency switched to GBP on my last invoice without any notice. Happy to send a bank statement if that helps. Thanks.,billing,billing,True,0.0786,0.625,0.183,0.0415,0.072
+TCK-0572,I keep getting error 500 when I export to PDF. I already reinstalled the app. I would appreciate a quick reply.,technical,technical,True,0.1695,0.0261,0.0364,0.0329,0.735
+TCK-0449,The courier marked my order as refused but I never spoke to anyone. The courier told me to contact you instead. Sent from my iPhone,shipping_delivery,shipping_delivery,True,0.0445,0.0506,0.0362,0.8308,0.0379
+TCK-0240,I am being charged for 15 seats but our team only has 3 people. Can you check what happened? Let me know what you need from me.,billing,billing,True,0.0327,0.8261,0.0546,0.0438,0.0428
+TCK-0005,"I would rather pause than cancel, is that possible? I do not want to be charged again. Sent from my iPhone",cancellation,cancellation,True,0.0273,0.0465,0.8824,0.0212,0.0226
+TCK-0564,The discount code was accepted at checkout but I was charged the full price anyway. Our finance close is on Friday so I need this sorted quickly. Thanks.,billing,billing,True,0.0621,0.7907,0.067,0.035,0.0452
+TCK-0302,The Slack integration disconnected itself and reconnecting fails. This is blocking our month-end close.,technical,technical,True,0.1135,0.1334,0.1704,0.0943,0.4885
+TCK-0203,My receipt for April is missing the tax breakdown.,billing,billing,True,0.1158,0.5674,0.0766,0.0994,0.1409
+TCK-0469,I have decided not to renew and would like confirmation in writing. This should take effect at the end of the current period. Let me know what you need from me.,cancellation,cancellation,True,0.0184,0.0323,0.8919,0.0285,0.0289
+TCK-0154,The page refreshes itself every few seconds while I am typing. It worked fine last week.,technical,technical,True,0.1145,0.1671,0.0894,0.0831,0.5458
+TCK-0059,"I want to stop the monthly box, the last two were disappointing. This is blocking our month-end close.",cancellation,cancellation,True,0.0707,0.0846,0.6603,0.1183,0.0661
+TCK-0377,I tried to cancel in settings but the button just reloads the page. I have been a customer for 4 years but the product no longer fits. Let me know what you need from me.,cancellation,cancellation,True,0.0724,0.077,0.7304,0.0472,0.073
+TCK-0341,The time zone setting keeps resetting to UTC after I save. Sent from my iPhone,technical,technical,True,0.1328,0.0967,0.0764,0.0979,0.5963
+TCK-0459,"I need to end the contract early, what are the fees? Please advise.",cancellation,cancellation,True,0.0597,0.0552,0.7629,0.0659,0.0563
+TCK-0586,The login page keeps redirecting me to a page that does not exist. I need access before a client call at 4pm. I would appreciate a quick reply.,account_access,account_access,True,0.4468,0.1578,0.0945,0.1398,0.1611
+TCK-0036,We were quoted an annual price but are being billed monthly at a higher rate. Sent from my iPhone,billing,billing,True,0.1105,0.6038,0.1158,0.0674,0.1025
+TCK-0468,I can log in on the website but not in the desktop app. This started after the update on August 17. I would appreciate a quick reply.,account_access,account_access,True,0.5449,0.0478,0.0497,0.0783,0.2793
+TCK-0221,I am being charged for 5 seats but our team only has 6 people. This is blocking our month-end close.,billing,billing,True,0.0692,0.7215,0.1298,0.0319,0.0476
+TCK-0098,The admin on our account left the company and we cannot transfer ownership. Thanks.,account_access,account_access,True,0.7366,0.0651,0.0773,0.062,0.0591

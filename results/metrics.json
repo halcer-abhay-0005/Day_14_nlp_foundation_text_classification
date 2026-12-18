@@ -1,0 +1,59 @@
+{
+  "seed": 42,
+  "test_size": 0.25,
+  "cv_folds": 5,
+  "train_rows": 445,
+  "test_rows": 149,
+  "features": 459,
+  "macro_f1": 0.9393,
+  "macro_f1_ci95": [
+    0.929,
+    0.9495
+  ],
+  "weighted_f1": 0.9393,
+  "accuracy": 0.9396,
+  "balanced_accuracy": 0.94,
+  "cv_macro_f1_mean": 0.9393,
+  "cv_macro_f1_std": 0.0115,
+  "per_class": {
+    "account_access": {
+      "precision": 0.9355,
+      "recall": 0.9667,
+      "f1-score": 0.9508,
+      "support": 30.0
+    },
+    "billing": {
+      "precision": 0.9655,
+      "recall": 0.9032,
+      "f1-score": 0.9333,
+      "support": 31.0
+    },
+    "cancellation": {
+      "precision": 0.9286,
+      "recall": 0.8966,
+      "f1-score": 0.9123,
+      "support": 29.0
+    },
+    "shipping_delivery": {
+      "precision": 0.9062,
+      "recall": 1.0,
+      "f1-score": 0.9508,
+      "support": 29.0
+    },
+    "technical": {
+      "precision": 0.9655,
+      "recall": 0.9333,
+      "f1-score": 0.9492,
+      "support": 30.0
+    }
+  },
+  "n_errors": 9,
+  "error_rate": 0.0604,
+  "class_counts_clean": {
+    "billing": 122,
+    "technical": 121,
+    "account_access": 119,
+    "cancellation": 116,
+    "shipping_delivery": 116
+  }
+}

@@ -1,0 +1,53 @@
+$ python scripts/run_audit.py
+raw rows:            624
+blank descriptions:  4
+exact duplicates:    14
+conflicting labels:  6
+class counts:        {'billing': 130, 'technical': 129, 'account_access': 126, 'shipping_delivery': 121, 'cancellation': 118}
+clean rows:          594
+clean class counts:  {'billing': 122, 'technical': 121, 'account_access': 119, 'cancellation': 116, 'shipping_delivery': 116}
+wrote /Users/apple/Desktop/30_day_learning/Day_14/data/tickets_clean.csv
+wrote /Users/apple/Desktop/30_day_learning/Day_14/results/audit_report.md
+
+$ python scripts/train_evaluate.py
+train=445 test=149
+dummy_most_frequent    cv_macro_f1=0.067 test_macro_f1=0.069 acc=0.208
+multinomial_nb         cv_macro_f1=0.933 test_macro_f1=0.933 acc=0.933
+linear_svc             cv_macro_f1=0.932 test_macro_f1=0.939 acc=0.940
+logistic_regression    cv_macro_f1=0.939 test_macro_f1=0.939 acc=0.940
+
+                   precision    recall  f1-score   support
+
+   account_access      0.935     0.967     0.951        30
+          billing      0.966     0.903     0.933        31
+     cancellation      0.929     0.897     0.912        29
+shipping_delivery      0.906     1.000     0.951        29
+        technical      0.966     0.933     0.949        30
+
+         accuracy                          0.940       149
+        macro avg      0.940     0.940     0.939       149
+     weighted avg      0.941     0.940     0.939       149
+
+macro F1 0.9393 | weighted F1 0.9393 | accuracy 0.9396 | balanced acc 0.9400
+errors: 9 / 149
+
+most confident errors:
+- [technical -> account_access] p=0.91 :: I am locked out of the admin console after changing my password. I have attached a screenshot o
+- [cancellation -> shipping_delivery] p=0.87 :: The courier marked my order as refused but I never spoke to anyone.
+- [account_access -> technical] p=0.85 :: Sync is stuck at uploading and never finishes. This happens for every user in our workspace.
+- [cancellation -> shipping_delivery] p=0.83 :: My October subscription box never arrived. Could you check with the carrier? Please advise.
+- [cancellation -> billing] p=0.81 :: I am being charged for 15 seats but our team only has 6 people. Happy to send a bank statement 
+- [billing -> cancellation] p=0.79 :: Cancel the renewal and refund the unused months. I have been a customer for 6 years but the pro
+- [billing -> shipping_delivery] p=0.60 :: I was double charged for the same order and now the courier says it is lost.
+- [billing -> account_access] p=0.47 :: My invoice and my login are both broken, who do I talk to?
+
+$ python scripts/run_ablation.py
+word_1gram_raw             cv=0.9414 (+/-0.011) holdout=0.9460 features=709
+word_1gram_stop            cv=0.9415 (+/-0.009) holdout=0.9395 features=459
+word_1gram_nostop_norm     cv=0.9319 (+/-0.020) holdout=0.9460 features=579
+word_1gram_stop_norm       cv=0.9393 (+/-0.011) holdout=0.9393 features=459
+word_12gram_stop_norm      cv=0.9325 (+/-0.010) holdout=0.9326 features=1129
+word_12gram_nostop_norm    cv=0.9347 (+/-0.014) holdout=0.9394 features=1834
+word_1gram_stem_norm       cv=0.9440 (+/-0.006) holdout=0.9460 features=448
+char_wb_3_5                cv=0.9432 (+/-0.017) holdout=0.9460 features=5573
+wrote /Users/apple/Desktop/30_day_learning/Day_14/results/ablation.md

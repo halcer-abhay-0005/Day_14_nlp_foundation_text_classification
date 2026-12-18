@@ -1,0 +1,10 @@
+ticket_id,description,true_class,predicted,confidence,runner_up,description_length
+TCK-0492,I am locked out of the admin console after changing my password. I have attached a screenshot of the error. Sent from my iPhone,technical,account_access,0.911,technical (0.04),127
+TCK-0192,The courier marked my order as refused but I never spoke to anyone.,cancellation,shipping_delivery,0.871,billing (0.04),67
+TCK-0347,Sync is stuck at uploading and never finishes. This happens for every user in our workspace.,account_access,technical,0.851,account_access (0.05),92
+TCK-0467,My October subscription box never arrived. Could you check with the carrier? Please advise.,cancellation,shipping_delivery,0.833,billing (0.05),91
+TCK-0123,I am being charged for 15 seats but our team only has 6 people. Happy to send a bank statement if that helps. Let me know what you need from me.,cancellation,billing,0.809,cancellation (0.09),144
+TCK-0462,Cancel the renewal and refund the unused months. I have been a customer for 6 years but the product no longer fits. I would appreciate a quick reply.,billing,cancellation,0.793,billing (0.09),149
+TCK-0054,I was double charged for the same order and now the courier says it is lost.,billing,shipping_delivery,0.598,billing (0.26),76
+TCK-0457,"My invoice and my login are both broken, who do I talk to?",billing,account_access,0.468,billing (0.24),58
+TCK-0490,The page refreshes itself every few seconds while I am typing. I would appreciate a quick reply.,technical,cancellation,0.245,account_access (0.24),96

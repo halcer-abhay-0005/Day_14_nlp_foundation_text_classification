@@ -1,0 +1,6 @@
+class,top_terms
+account_access,"login (+2.11), password (+1.86), forgot (+1.76), admin (+1.63), 2fa (+1.60), screenshot (+1.54), expired (+1.50), code (+1.45), email (+1.33), invite (+1.24), started (+1.20), locked (+1.20)"
+billing,"charged (+2.62), card (+2.22), payment (+1.64), billed (+1.61), invoice (+1.54), happened (+1.53), refund (+1.33), difference (+1.30), price (+1.24), twice (+1.19), num (+1.17), finance (+1.13)"
+cancellation,"cancel (+4.34), want (+2.16), end (+1.53), subscription (+1.51), contract (+1.48), confirm (+1.47), cancellation (+1.45), period (+1.15), cancelled (+1.11), like (+1.09), mistake (+1.07), did (+1.06)"
+shipping_delivery,"order (+2.67), delivery (+2.47), arrived (+2.14), tracking (+2.06), carrier (+1.79), box (+1.74), replacement (+1.63), courier (+1.59), delivered (+1.54), parcel (+1.37), left (+1.33), days (+1.29)"
+technical,"app (+1.62), error (+1.26), text (+1.24), mobile (+1.21), console (+1.21), open (+1.18), macos (+1.13), chrome (+1.13), bulk (+1.09), happens (+1.01), browser (+1.00), firing (+1.00)"
