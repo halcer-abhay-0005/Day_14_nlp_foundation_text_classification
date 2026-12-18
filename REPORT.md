@@ -1,4 +1,11 @@
-# Day 14 — Daily report
+# Day 14 — Daily report - NLP Foundation Text Classification
+
+- **Developer:** Abhay Gour
+- **Assignment:** Day 13 daily report - ann project pretraining transfer learning
+- **Date:** 2026-12-18
+- **Repository URL:** https://github.com/halcer-abhay-0005/Day_14_nlp_foundation_text_classification.git
+- **Latest commit hash:** `842579d`
+- **Pull Request:** N/A — no pull request created
 
 ## Topics learned
 
