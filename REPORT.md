@@ -50,8 +50,8 @@
 - Dummy baseline: 0.208 accuracy, 0.069 macro F1.
 - Naive Bayes 0.933, linear SVC 0.939. The representation is doing the work, not
   the classifier.
-- Ablation: all word variants between 0.932 and 0.944 CV macro F1, i.e. within
-  one or two tickets. Bigrams were the weakest relative to their cost.
+- Ablation: all variants between 0.932 and 0.944 CV macro F1, i.e. within one or
+  two tickets. Bigrams were the weakest relative to their cost.
 
 ## One bug and its root cause
 
@@ -84,7 +84,7 @@ data.
 
 The blocker was the error ceiling: after 0.94, further tuning moved nothing. I
 tried bigrams, keeping stop words, stemming, character n-grams, Naive Bayes and
-an SVC. All of it landed within a point, and inspection showed why: five of the
+an SVC. All of it landed within about a point, and inspection showed why: five of the
 nine holdout errors are tickets whose gold label contradicts the text. That is a
 measurement problem, not a modelling problem, so I stopped tuning and wrote the
 error analysis instead. I did not relabel the holdout, because that would turn an
@@ -159,8 +159,9 @@ measured, roughly 0.97 if the five suspect labels were corrected.
 # Acceptance criteria
 
 - [x] **Preprocessing is fit only within the training workflow.** Vectorizer and
-      classifier are one `Pipeline`; CV refits per fold. The leakage test injects
-      a token that exists only in test and asserts it is out-of-vocabulary.
+      classifier are one `Pipeline`; CV refits per fold. The leakage test asserts
+      that an invented token absent from training is out-of-vocabulary and
+      contributes no features.
 - [x] **Metrics are appropriate for class distribution.** 116–122 tickets per
       class, so accuracy is meaningful; macro F1 and balanced accuracy are
       reported alongside it, plus per-class precision/recall/F1 and the full

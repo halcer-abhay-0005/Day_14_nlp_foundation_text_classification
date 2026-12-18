@@ -33,8 +33,8 @@ Holdout: 149 tickets, never used for fitting or for choosing the configuration.
 
 The dummy classifier that always predicts the most common class gets 0.208
 accuracy and 0.069 macro F1. That gap is the actual result. Everything else
-(Naive Bayes at 0.933, linear SVC at 0.939) is close enough to confirm that the
-representation, not the classifier, is doing the work.
+(Naive Bayes at 0.933, linear SVC at 0.939 on the same holdout) is close enough
+to confirm that the representation, not the classifier, is doing the work.
 
 The full write-up of the nine holdout mistakes is in
 [`results/error_analysis.md`](results/error_analysis.md). Short version: five of
@@ -111,9 +111,9 @@ models/     baseline_tfidf_logreg.joblib
 | Exact duplicate rows | 14 | dropped |
 | Contradictory duplicates | 6 (all 2-row ties) | both rows dropped; majority vote when one exists |
 
-Dropping is not free. Four blanks and twelve contradictory rows are 4.8% of the
-export gone before modelling, and the contradictory rows are the most interesting
-ones. I chose to drop rather than guess because a wrong label is worse than a
+Dropping is not free. Four blanks, fourteen exact duplicates and twelve
+contradictory rows add up to 4.8% of the export gone before modelling, and the
+contradictory rows are the most interesting ones. I chose to drop rather than guess because a wrong label is worse than a
 missing one for a baseline whose metrics you intend to trust.
 
 Class balance after cleaning: 116 to 122 per class. Close enough that accuracy
@@ -126,7 +126,7 @@ Every choice below is in the ablation table (`results/ablation.md`), which is a
 caution against over-reading it: the spread between variants is about one or two
 tickets.
 
-- **Lowercase and strip accents.** Masked as a custom `preprocessor`, which
+- **Lowercase and strip accents.** Implemented as a custom `preprocessor`, which
   replaces scikit-learn's default one. That detail caused a real bug: `The` and
   `the` both entered the vocabulary because the default lowercasing was silently
   bypassed. The normaliser now lowercases explicitly, and a test checks that no
